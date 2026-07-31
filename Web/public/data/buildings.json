@@ -1,0 +1,447 @@
+{
+  "fictional": true,
+  "centerSemantics": "baseCenter",
+  "buildings": [
+    {
+      "id": "BLD-OPS-01",
+      "name": "数字运营中心",
+      "zoneId": "ZON-A",
+      "purpose": "operations_control",
+      "floors": 8,
+      "size": [
+        96,
+        42,
+        36
+      ],
+      "center": [
+        420,
+        200,
+        0
+      ],
+      "cameraPresetId": "CAM_MAIN_GATE",
+      "interaction": "hero",
+      "areaM2": 4032,
+      "footprint": [
+        [
+          372,
+          179
+        ],
+        [
+          468,
+          179
+        ],
+        [
+          468,
+          221
+        ],
+        [
+          372,
+          221
+        ]
+      ],
+      "footprintAreaM2": 4032,
+      "grossFloorAreaM2": 32256
+    },
+    {
+      "id": "BLD-HQ-01",
+      "name": "总部办公楼",
+      "zoneId": "ZON-A",
+      "purpose": "headquarters",
+      "floors": 12,
+      "size": [
+        112,
+        40,
+        48
+      ],
+      "center": [
+        580,
+        210,
+        0
+      ],
+      "cameraPresetId": "CAM_MAIN_GATE",
+      "interaction": "hero",
+      "areaM2": 4480,
+      "footprint": [
+        [
+          524,
+          190
+        ],
+        [
+          636,
+          190
+        ],
+        [
+          636,
+          230
+        ],
+        [
+          524,
+          230
+        ]
+      ],
+      "footprintAreaM2": 4480,
+      "grossFloorAreaM2": 53760
+    },
+    {
+      "id": "BLD-EXH-01",
+      "name": "企业展示中心",
+      "zoneId": "ZON-A",
+      "purpose": "exhibition",
+      "floors": 3,
+      "size": [
+        72,
+        52,
+        20
+      ],
+      "center": [
+        280,
+        140,
+        0
+      ],
+      "cameraPresetId": "CAM_MAIN_GATE",
+      "interaction": "selectable",
+      "areaM2": 3744,
+      "footprint": [
+        [
+          244,
+          114
+        ],
+        [
+          316,
+          114
+        ],
+        [
+          316,
+          166
+        ],
+        [
+          244,
+          166
+        ]
+      ],
+      "footprintAreaM2": 3744,
+      "grossFloorAreaM2": 11232
+    },
+    {
+      "id": "BLD-RND-01",
+      "name": "研发楼 A",
+      "zoneId": "ZON-B",
+      "purpose": "research",
+      "floors": 7,
+      "size": [
+        88,
+        36,
+        30
+      ],
+      "center": [
+        820,
+        520,
+        0
+      ],
+      "cameraPresetId": "CAM_RESEARCH",
+      "interaction": "selectable",
+      "areaM2": 3168,
+      "footprint": [
+        [
+          776,
+          502
+        ],
+        [
+          864,
+          502
+        ],
+        [
+          864,
+          538
+        ],
+        [
+          776,
+          538
+        ]
+      ],
+      "footprintAreaM2": 3168,
+      "grossFloorAreaM2": 22176
+    },
+    {
+      "id": "BLD-RND-02",
+      "name": "研发楼 B",
+      "zoneId": "ZON-B",
+      "purpose": "research",
+      "floors": 7,
+      "size": [
+        88,
+        36,
+        30
+      ],
+      "center": [
+        960,
+        520,
+        0
+      ],
+      "cameraPresetId": "CAM_RESEARCH",
+      "interaction": "selectable",
+      "areaM2": 3168,
+      "footprint": [
+        [
+          916,
+          502
+        ],
+        [
+          1004,
+          502
+        ],
+        [
+          1004,
+          538
+        ],
+        [
+          916,
+          538
+        ]
+      ],
+      "footprintAreaM2": 3168,
+      "grossFloorAreaM2": 22176
+    },
+    {
+      "id": "BLD-LAB-01",
+      "name": "实验与试制中心",
+      "zoneId": "ZON-B",
+      "purpose": "lab_pilot",
+      "floors": 4,
+      "size": [
+        92,
+        54,
+        22
+      ],
+      "center": [
+        880,
+        380,
+        0
+      ],
+      "cameraPresetId": "CAM_RESEARCH",
+      "interaction": "selectable",
+      "areaM2": 4968,
+      "footprint": [
+        [
+          834,
+          353
+        ],
+        [
+          926,
+          353
+        ],
+        [
+          926,
+          407
+        ],
+        [
+          834,
+          407
+        ]
+      ],
+      "footprintAreaM2": 4968,
+      "grossFloorAreaM2": 19872
+    },
+    {
+      "id": "BLD-DC-01",
+      "name": "数据中心",
+      "zoneId": "ZON-C",
+      "purpose": "data_center",
+      "floors": 3,
+      "size": [
+        94,
+        56,
+        18
+      ],
+      "center": [
+        200,
+        580,
+        0
+      ],
+      "cameraPresetId": "CAM_ENERGY",
+      "interaction": "hotspot",
+      "areaM2": 5264,
+      "footprint": [
+        [
+          153,
+          552
+        ],
+        [
+          247,
+          552
+        ],
+        [
+          247,
+          608
+        ],
+        [
+          153,
+          608
+        ]
+      ],
+      "footprintAreaM2": 5264,
+      "grossFloorAreaM2": 15792
+    },
+    {
+      "id": "BLD-ENE-01",
+      "name": "综合能源站",
+      "zoneId": "ZON-C",
+      "purpose": "energy_station",
+      "floors": 2,
+      "size": [
+        64,
+        44,
+        16
+      ],
+      "center": [
+        320,
+        480,
+        0
+      ],
+      "cameraPresetId": "CAM_ENERGY",
+      "interaction": "hotspot",
+      "areaM2": 2816,
+      "footprint": [
+        [
+          288,
+          458
+        ],
+        [
+          352,
+          458
+        ],
+        [
+          352,
+          502
+        ],
+        [
+          288,
+          502
+        ]
+      ],
+      "footprintAreaM2": 2816,
+      "grossFloorAreaM2": 5632
+    },
+    {
+      "id": "BLD-LOG-01",
+      "name": "仓储物流中心",
+      "zoneId": "ZON-C",
+      "purpose": "logistics",
+      "floors": 2,
+      "size": [
+        124,
+        68,
+        17
+      ],
+      "center": [
+        280,
+        700,
+        0
+      ],
+      "cameraPresetId": "CAM_LOGISTICS",
+      "interaction": "selectable",
+      "areaM2": 8432,
+      "footprint": [
+        [
+          218,
+          666
+        ],
+        [
+          342,
+          666
+        ],
+        [
+          342,
+          734
+        ],
+        [
+          218,
+          734
+        ]
+      ],
+      "footprintAreaM2": 8432,
+      "grossFloorAreaM2": 16864
+    },
+    {
+      "id": "BLD-SVC-01",
+      "name": "公共服务中心",
+      "zoneId": "ZON-D",
+      "purpose": "public_service",
+      "floors": 5,
+      "size": [
+        78,
+        42,
+        24
+      ],
+      "center": [
+        850,
+        150,
+        0
+      ],
+      "cameraPresetId": "CAM_PUBLIC",
+      "interaction": "selectable",
+      "areaM2": 3276,
+      "footprint": [
+        [
+          811,
+          129
+        ],
+        [
+          889,
+          129
+        ],
+        [
+          889,
+          171
+        ],
+        [
+          811,
+          171
+        ]
+      ],
+      "footprintAreaM2": 3276,
+      "grossFloorAreaM2": 16380
+    },
+    {
+      "id": "BLD-PKG-01",
+      "name": "立体停车楼",
+      "zoneId": "ZON-D",
+      "purpose": "parking",
+      "floors": 5,
+      "size": [
+        82,
+        46,
+        19
+      ],
+      "center": [
+        1000,
+        160,
+        0
+      ],
+      "cameraPresetId": "CAM_PUBLIC",
+      "interaction": "selectable",
+      "areaM2": 3772,
+      "footprint": [
+        [
+          959,
+          137
+        ],
+        [
+          1041,
+          137
+        ],
+        [
+          1041,
+          183
+        ],
+        [
+          959,
+          183
+        ]
+      ],
+      "footprintAreaM2": 3772,
+      "grossFloorAreaM2": 18860
+    }
+  ],
+  "areaSemantics": "footprint"
+}

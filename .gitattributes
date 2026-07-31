@@ -1,0 +1,12 @@
+# Keep source and vendored text byte-stable across operating systems.
+* text=auto eol=lf
+
+# Binary design and runtime assets must never be line-ending normalized.
+*.blend binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.wasm binary
+*.glb binary
+*.ktx2 binary

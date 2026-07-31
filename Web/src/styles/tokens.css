@@ -1,0 +1,63 @@
+/**
+ * Design tokens only — empty-shell visual baseline for P0.
+ * No production business views.
+ */
+:root {
+  /* Brand */
+  --color-brand-primary: #c8102e;
+  --color-brand-accent: #00c2b8;
+  --color-brand-ink: #0f1419;
+
+  /* Surfaces */
+  --color-bg-base: #0b0f14;
+  --color-bg-panel: #121820;
+  --color-bg-elevated: #1a222d;
+  --color-border: #2a3544;
+  --color-border-strong: #3d4d63;
+
+  /* Text */
+  --color-text-primary: #e8eef6;
+  --color-text-secondary: #9aabc0;
+  --color-text-muted: #6b7c90;
+  --color-text-inverse: #0b0f14;
+
+  /* Status */
+  --color-status-ok: #2ecc71;
+  --color-status-warn: #f1c40f;
+  --color-status-crit: #e74c3c;
+  --color-status-info: #3498db;
+
+  /* Typography */
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.5rem;
+  --font-size-2xl: 2rem;
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.5;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 3rem;
+
+  /* Radius / elevation */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --shadow-panel: 0 8px 24px rgba(0, 0, 0, 0.35);
+
+  /* Layout */
+  --shell-header-height: 56px;
+  --shell-sidebar-width: 280px;
+  --z-shell: 10;
+  --z-overlay: 100;
+  --z-error: 1000;
+}

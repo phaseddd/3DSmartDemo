@@ -1,0 +1,293 @@
+{
+  "fictional": true,
+  "vehicles": [
+    {
+      "id": "VEH-001",
+      "kind": "logistics",
+      "routeId": "RTE-LOGISTICS",
+      "position": [
+        258.8,
+        655,
+        0
+      ],
+      "status": "moving",
+      "label": "Fictional logistics 1"
+    },
+    {
+      "id": "VEH-002",
+      "kind": "logistics",
+      "routeId": "RTE-LOGISTICS",
+      "position": [
+        258.8,
+        655,
+        0
+      ],
+      "status": "idle",
+      "label": "Fictional logistics 2"
+    },
+    {
+      "id": "VEH-003",
+      "kind": "logistics",
+      "routeId": "RTE-LOGISTICS",
+      "position": [
+        258.8,
+        655,
+        0
+      ],
+      "status": "idle",
+      "label": "Fictional logistics 3"
+    },
+    {
+      "id": "VEH-004",
+      "kind": "logistics",
+      "routeId": "RTE-LOGISTICS",
+      "position": [
+        258.8,
+        655,
+        0
+      ],
+      "status": "idle",
+      "label": "Fictional logistics 4"
+    },
+    {
+      "id": "VEH-005",
+      "kind": "patrol",
+      "routeId": "RTE-PATROL",
+      "position": [
+        1104.9,
+        60,
+        0
+      ],
+      "status": "moving",
+      "label": "Fictional patrol 5"
+    },
+    {
+      "id": "VEH-006",
+      "kind": "patrol",
+      "routeId": "RTE-PATROL",
+      "position": [
+        1120,
+        187.7,
+        0
+      ],
+      "status": "idle",
+      "label": "Fictional patrol 6"
+    },
+    {
+      "id": "VEH-007",
+      "kind": "fire_truck",
+      "routeId": "RTE-FIRE-INGRESS",
+      "position": [
+        500,
+        20,
+        0
+      ],
+      "status": "idle",
+      "label": "Fictional fire_truck 7"
+    },
+    {
+      "id": "VEH-008",
+      "kind": "visitor",
+      "routeId": "RTE-VISITOR-PARK",
+      "position": [
+        391.2,
+        30.6,
+        0
+      ],
+      "status": "idle",
+      "label": "Fictional visitor 8"
+    },
+    {
+      "id": "VEH-009",
+      "kind": "visitor",
+      "routeId": "RTE-VISITOR-PARK",
+      "position": [
+        408.3,
+        37.1,
+        0
+      ],
+      "status": "moving",
+      "label": "Fictional visitor 9"
+    },
+    {
+      "id": "VEH-010",
+      "kind": "visitor",
+      "routeId": "RTE-VISITOR-PARK",
+      "position": [
+        405.8,
+        36.4,
+        0
+      ],
+      "status": "idle",
+      "label": "Fictional visitor 10"
+    },
+    {
+      "id": "VEH-011",
+      "kind": "visitor",
+      "routeId": "RTE-VISITOR-PARK",
+      "position": [
+        403.2,
+        35.8,
+        0
+      ],
+      "status": "idle",
+      "label": "Fictional visitor 11"
+    },
+    {
+      "id": "VEH-012",
+      "kind": "visitor",
+      "routeId": "RTE-VISITOR-PARK",
+      "position": [
+        400.7,
+        35.2,
+        0
+      ],
+      "status": "idle",
+      "label": "Fictional visitor 12"
+    },
+    {
+      "id": "VEH-013",
+      "kind": "visitor",
+      "routeId": "RTE-VISITOR-PARK",
+      "position": [
+        398.3,
+        34.1,
+        0
+      ],
+      "status": "moving",
+      "label": "Fictional visitor 13"
+    },
+    {
+      "id": "VEH-014",
+      "kind": "visitor",
+      "routeId": "RTE-VISITOR-PARK",
+      "position": [
+        395.9,
+        32.9,
+        0
+      ],
+      "status": "idle",
+      "label": "Fictional visitor 14"
+    },
+    {
+      "id": "VEH-015",
+      "kind": "visitor",
+      "routeId": "RTE-VISITOR-PARK",
+      "position": [
+        393.5,
+        31.8,
+        0
+      ],
+      "status": "idle",
+      "label": "Fictional visitor 15"
+    },
+    {
+      "id": "VEH-016",
+      "kind": "service",
+      "routeId": "RTE-MAIN-LOOP",
+      "position": [
+        653.9,
+        760,
+        0
+      ],
+      "status": "idle",
+      "label": "Fictional service 16"
+    },
+    {
+      "id": "VEH-017",
+      "kind": "service",
+      "routeId": "RTE-MAIN-LOOP",
+      "position": [
+        510.4,
+        760,
+        0
+      ],
+      "status": "moving",
+      "label": "Fictional service 17"
+    },
+    {
+      "id": "VEH-018",
+      "kind": "service",
+      "routeId": "RTE-MAIN-LOOP",
+      "position": [
+        367,
+        760,
+        0
+      ],
+      "status": "idle",
+      "label": "Fictional service 18"
+    },
+    {
+      "id": "VEH-019",
+      "kind": "service",
+      "routeId": "RTE-MAIN-LOOP",
+      "position": [
+        223.5,
+        760,
+        0
+      ],
+      "status": "idle",
+      "label": "Fictional service 19"
+    },
+    {
+      "id": "VEH-020",
+      "kind": "service",
+      "routeId": "RTE-MAIN-LOOP",
+      "position": [
+        100,
+        740.1,
+        0
+      ],
+      "status": "idle",
+      "label": "Fictional service 20"
+    },
+    {
+      "id": "VEH-021",
+      "kind": "service",
+      "routeId": "RTE-MAIN-LOOP",
+      "position": [
+        100,
+        596.6,
+        0
+      ],
+      "status": "moving",
+      "label": "Fictional service 21"
+    },
+    {
+      "id": "VEH-022",
+      "kind": "bus",
+      "routeId": "RTE-MAIN-LOOP",
+      "position": [
+        100,
+        453.2,
+        0
+      ],
+      "status": "idle",
+      "label": "Fictional bus 22"
+    },
+    {
+      "id": "VEH-023",
+      "kind": "bus",
+      "routeId": "RTE-MAIN-LOOP",
+      "position": [
+        100,
+        309.7,
+        0
+      ],
+      "status": "idle",
+      "label": "Fictional bus 23"
+    },
+    {
+      "id": "VEH-024",
+      "kind": "bus",
+      "routeId": "RTE-MAIN-LOOP",
+      "position": [
+        100,
+        166.3,
+        0
+      ],
+      "status": "idle",
+      "label": "Fictional bus 24"
+    }
+  ]
+}

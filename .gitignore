@@ -1,0 +1,55 @@
+# Reproducible JavaScript dependencies and local caches
+Web/node_modules/
+Web/.vite/
+Web/.vite-temp/
+Web/.tmp/
+
+# Build and exported runtime products
+Web/dist/
+Web/dist-ssr/
+Web/public/models/
+
+# Logs and machine-local configuration
+logs/
+*.log
+.env
+.env.*
+!.env.example
+!.env.template
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.local
+
+# Test and browser-run reports
+coverage/
+test-results/
+playwright-report/
+.nyc_output/
+
+# Retired or machine-local run surfaces must stay outside the repository
+Artifacts/
+Plan/evidence/
+Plan/archive/
+Plan/checkpoints/
+Blender/exports/
+Blender/renders/
+Blender/checkpoints/
+
+# Blender and Python transient files
+*.blend[0-9]*
+**/__pycache__/
+**/*.pyc
+
+# Editor and operating-system noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

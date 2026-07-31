@@ -1,0 +1,290 @@
+{
+  "id": "SCN-DEMO-6MIN",
+  "fixedSeed": 20260727,
+  "durationSec": 360,
+  "fictional": true,
+  "events": [
+    {
+      "at": 0,
+      "type": "phase.normal",
+      "payload": {
+        "phase": "normal",
+        "label": "正常运营",
+        "tour": true
+      }
+    },
+    {
+      "at": 0,
+      "type": "tour.start",
+      "payload": {
+        "routeId": "RTE-TOUR",
+        "landmarks": [
+          "BLD-OPS-01",
+          "BLD-HQ-01",
+          "BLD-RND-01"
+        ]
+      }
+    },
+    {
+      "at": 60,
+      "type": "phase.load_rise",
+      "payload": {
+        "phase": "load_rise",
+        "label": "午后负荷上升",
+        "loadFactor": 1.25
+      }
+    },
+    {
+      "at": 60,
+      "type": "energy.load_up",
+      "targetTwinId": "BLD-HQ-01",
+      "payload": {
+        "intensity": "elevated",
+        "buildingLoadKw": 420
+      }
+    },
+    {
+      "at": 90,
+      "type": "energy.flow_faster",
+      "targetTwinId": "BLD-ENE-01",
+      "payload": {
+        "flowScale": 1.4
+      }
+    },
+    {
+      "at": 120,
+      "type": "phase.chiller_warning",
+      "payload": {
+        "phase": "chiller_warning",
+        "label": "冷机温度异常"
+      }
+    },
+    {
+      "at": 120,
+      "type": "device.warning",
+      "targetTwinId": "BLD-ENE-01",
+      "payload": {
+        "deviceId": "DEV-HVAC-001",
+        "metric": "chiller_leaving_temp",
+        "value": 14.8,
+        "unit": "C",
+        "threshold": 12,
+        "severity": 2
+      }
+    },
+    {
+      "at": 140,
+      "type": "alarm.raise",
+      "targetTwinId": "BLD-ENE-01",
+      "payload": {
+        "alarmId": "ALM-ENE-CHILLER-01",
+        "severity": 2,
+        "category": "hvac",
+        "message": "综合能源站冷机出水温度偏高"
+      }
+    },
+    {
+      "at": 160,
+      "type": "phase.smoke_alarm",
+      "payload": {
+        "phase": "smoke_alarm",
+        "label": "烟感触发"
+      }
+    },
+    {
+      "at": 160,
+      "type": "alarm.raise",
+      "targetTwinId": "BLD-ENE-01",
+      "payload": {
+        "alarmId": "ALM-ENE-SMOKE-01",
+        "severity": 1,
+        "category": "fire",
+        "message": "综合能源站烟感告警",
+        "deviceId": "DEV-FIRE-001"
+      }
+    },
+    {
+      "at": 165,
+      "type": "camera.focus",
+      "targetTwinId": "BLD-ENE-01",
+      "payload": {
+        "presetId": "CAM_ENERGY",
+        "pulse": "red"
+      }
+    },
+    {
+      "at": 170,
+      "type": "view.switch",
+      "payload": {
+        "view": "emergency",
+        "reason": "smoke_alarm"
+      }
+    },
+    {
+      "at": 175,
+      "type": "alarm.acknowledge",
+      "targetTwinId": "BLD-ENE-01",
+      "payload": {
+        "alarmId": "ALM-ENE-SMOKE-01",
+        "status": "acknowledged",
+        "message": "运营确认烟感告警"
+      }
+    },
+    {
+      "at": 180,
+      "type": "fx.smoke",
+      "targetTwinId": "BLD-ENE-01",
+      "payload": {
+        "intensity": 0.35,
+        "buildingId": "BLD-ENE-01"
+      }
+    },
+    {
+      "at": 200,
+      "type": "phase.response",
+      "payload": {
+        "phase": "response",
+        "label": "联动处置"
+      }
+    },
+    {
+      "at": 200,
+      "type": "access.release",
+      "targetTwinId": "BLD-ENE-01",
+      "payload": {
+        "mode": "egress_open"
+      }
+    },
+    {
+      "at": 205,
+      "type": "route.play",
+      "payload": {
+        "routeId": "RTE-EVAC-ENE",
+        "purpose": "evacuation"
+      }
+    },
+    {
+      "at": 210,
+      "type": "vehicle.dispatch",
+      "payload": {
+        "vehicleId": "VEH-007",
+        "vehicleKind": "fire_truck",
+        "fromGate": "GAT-MAIN-01",
+        "toBuilding": "BLD-ENE-01",
+        "routeId": "RTE-FIRE-INGRESS",
+        "direction": "forward",
+        "startAtRouteEnd": "start"
+      }
+    },
+    {
+      "at": 215,
+      "type": "broadcast.announce",
+      "targetTwinId": "BLD-ENE-01",
+      "payload": {
+        "mode": "pa_evac",
+        "message": "综合能源站区域疏散广播",
+        "buildingId": "BLD-ENE-01"
+      }
+    },
+    {
+      "at": 220,
+      "type": "workorder.create",
+      "targetTwinId": "BLD-ENE-01",
+      "payload": {
+        "workOrderId": "WO-FICTION-001",
+        "category": "fire_response"
+      }
+    },
+    {
+      "at": 260,
+      "type": "phase.on_scene",
+      "payload": {
+        "phase": "on_scene",
+        "label": "到场与控制"
+      }
+    },
+    {
+      "at": 260,
+      "type": "fx.smoke",
+      "targetTwinId": "BLD-ENE-01",
+      "payload": {
+        "intensity": 0.12
+      }
+    },
+    {
+      "at": 270,
+      "type": "alarm.downgrade",
+      "targetTwinId": "BLD-ENE-01",
+      "payload": {
+        "alarmId": "ALM-ENE-SMOKE-01",
+        "severity": 2,
+        "status": "processing"
+      }
+    },
+    {
+      "at": 300,
+      "type": "device.recover",
+      "targetTwinId": "BLD-ENE-01",
+      "payload": {
+        "deviceId": "DEV-HVAC-001"
+      }
+    },
+    {
+      "at": 320,
+      "type": "phase.recovery",
+      "payload": {
+        "phase": "recovery",
+        "label": "解除与复盘"
+      }
+    },
+    {
+      "at": 320,
+      "type": "fx.smoke",
+      "targetTwinId": "BLD-ENE-01",
+      "payload": {
+        "intensity": 0
+      }
+    },
+    {
+      "at": 330,
+      "type": "alarm.resolve",
+      "targetTwinId": "BLD-ENE-01",
+      "payload": {
+        "alarmId": "ALM-ENE-SMOKE-01",
+        "status": "resolved"
+      }
+    },
+    {
+      "at": 340,
+      "type": "alarm.resolve",
+      "targetTwinId": "BLD-ENE-01",
+      "payload": {
+        "alarmId": "ALM-ENE-CHILLER-01",
+        "status": "resolved"
+      }
+    },
+    {
+      "at": 350,
+      "type": "summary.ready",
+      "payload": {
+        "phase": "complete",
+        "durationSec": 350,
+        "responseSec": 100,
+        "linkedDevices": [
+          "DEV-FIRE-001",
+          "DEV-HVAC-001",
+          "DEV-CAM-008"
+        ],
+        "canReset": true
+      }
+    },
+    {
+      "at": 360,
+      "type": "phase.end",
+      "payload": {
+        "phase": "end",
+        "label": "演示结束可重置"
+      }
+    }
+  ]
+}

@@ -1,0 +1,3444 @@
+{
+  "fictional": true,
+  "fixedSeed": 20260727,
+  "series": [
+    {
+      "id": "energy-today-5min",
+      "granularity": "5min",
+      "sampleCount": 288,
+      "originIso": "2026-07-27T00:00:00+08:00",
+      "referenceIso": "2026-07-27T00:00:00+08:00",
+      "timeDirection": "forward_from_origin",
+      "window": "today",
+      "fixedSeed": 20260727,
+      "samples": [
+        {
+          "tMin": 0,
+          "loadKw": 1812,
+          "pvKw": 0,
+          "soc": 0.6011,
+          "carbonT": 0.060399999999999995
+        },
+        {
+          "tMin": 5,
+          "loadKw": 1832.8,
+          "pvKw": 0,
+          "soc": 0.5804,
+          "carbonT": 0.0611
+        },
+        {
+          "tMin": 10,
+          "loadKw": 1806.6,
+          "pvKw": 0,
+          "soc": 0.5656,
+          "carbonT": 0.060200000000000004
+        },
+        {
+          "tMin": 15,
+          "loadKw": 1884.2,
+          "pvKw": 0,
+          "soc": 0.5497000000000001,
+          "carbonT": 0.0628
+        },
+        {
+          "tMin": 20,
+          "loadKw": 1893,
+          "pvKw": 0,
+          "soc": 0.5291,
+          "carbonT": 0.0631
+        },
+        {
+          "tMin": 25,
+          "loadKw": 1871.3,
+          "pvKw": 0,
+          "soc": 0.508,
+          "carbonT": 0.0624
+        },
+        {
+          "tMin": 30,
+          "loadKw": 1858.8,
+          "pvKw": 0,
+          "soc": 0.4845,
+          "carbonT": 0.062
+        },
+        {
+          "tMin": 35,
+          "loadKw": 1891.1,
+          "pvKw": 0,
+          "soc": 0.4686,
+          "carbonT": 0.063
+        },
+        {
+          "tMin": 40,
+          "loadKw": 1818.6,
+          "pvKw": 0,
+          "soc": 0.45439999999999997,
+          "carbonT": 0.0606
+        },
+        {
+          "tMin": 45,
+          "loadKw": 1931.8,
+          "pvKw": 0,
+          "soc": 0.4304,
+          "carbonT": 0.0644
+        },
+        {
+          "tMin": 50,
+          "loadKw": 1871.5,
+          "pvKw": 0,
+          "soc": 0.4095,
+          "carbonT": 0.0624
+        },
+        {
+          "tMin": 55,
+          "loadKw": 1852.1,
+          "pvKw": 0,
+          "soc": 0.3946,
+          "carbonT": 0.061700000000000005
+        },
+        {
+          "tMin": 60,
+          "loadKw": 1959.3,
+          "pvKw": 0,
+          "soc": 0.3743,
+          "carbonT": 0.0653
+        },
+        {
+          "tMin": 65,
+          "loadKw": 1892,
+          "pvKw": 0,
+          "soc": 0.356,
+          "carbonT": 0.0631
+        },
+        {
+          "tMin": 70,
+          "loadKw": 1966,
+          "pvKw": 0,
+          "soc": 0.3328,
+          "carbonT": 0.0655
+        },
+        {
+          "tMin": 75,
+          "loadKw": 1869.2,
+          "pvKw": 0,
+          "soc": 0.31089999999999995,
+          "carbonT": 0.062299999999999994
+        },
+        {
+          "tMin": 80,
+          "loadKw": 1968.4,
+          "pvKw": 0,
+          "soc": 0.2882,
+          "carbonT": 0.06559999999999999
+        },
+        {
+          "tMin": 85,
+          "loadKw": 1917,
+          "pvKw": 0,
+          "soc": 0.265,
+          "carbonT": 0.0639
+        },
+        {
+          "tMin": 90,
+          "loadKw": 1925.2,
+          "pvKw": 0,
+          "soc": 0.24509999999999998,
+          "carbonT": 0.06420000000000001
+        },
+        {
+          "tMin": 95,
+          "loadKw": 1966.7,
+          "pvKw": 0,
+          "soc": 0.2215,
+          "carbonT": 0.06559999999999999
+        },
+        {
+          "tMin": 100,
+          "loadKw": 1916.9,
+          "pvKw": 0,
+          "soc": 0.1981,
+          "carbonT": 0.0639
+        },
+        {
+          "tMin": 105,
+          "loadKw": 1954.7,
+          "pvKw": 0,
+          "soc": 0.1739,
+          "carbonT": 0.06520000000000001
+        },
+        {
+          "tMin": 110,
+          "loadKw": 1984.5,
+          "pvKw": 0,
+          "soc": 0.1576,
+          "carbonT": 0.06620000000000001
+        },
+        {
+          "tMin": 115,
+          "loadKw": 1932.5,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0644
+        },
+        {
+          "tMin": 120,
+          "loadKw": 2018.1,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0673
+        },
+        {
+          "tMin": 125,
+          "loadKw": 2059.4,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0686
+        },
+        {
+          "tMin": 130,
+          "loadKw": 2033.4,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0678
+        },
+        {
+          "tMin": 135,
+          "loadKw": 1962.8,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0654
+        },
+        {
+          "tMin": 140,
+          "loadKw": 2010.6,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.067
+        },
+        {
+          "tMin": 145,
+          "loadKw": 2014.5,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.06720000000000001
+        },
+        {
+          "tMin": 150,
+          "loadKw": 2030.3,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0677
+        },
+        {
+          "tMin": 155,
+          "loadKw": 2008.6,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.067
+        },
+        {
+          "tMin": 160,
+          "loadKw": 2044.8,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0682
+        },
+        {
+          "tMin": 165,
+          "loadKw": 2015.8,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.06720000000000001
+        },
+        {
+          "tMin": 170,
+          "loadKw": 2022.7,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0674
+        },
+        {
+          "tMin": 175,
+          "loadKw": 2121.9,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0707
+        },
+        {
+          "tMin": 180,
+          "loadKw": 2049,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0683
+        },
+        {
+          "tMin": 185,
+          "loadKw": 2089.4,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0696
+        },
+        {
+          "tMin": 190,
+          "loadKw": 2123.6,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0708
+        },
+        {
+          "tMin": 195,
+          "loadKw": 2107.5,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0703
+        },
+        {
+          "tMin": 200,
+          "loadKw": 2102.5,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0701
+        },
+        {
+          "tMin": 205,
+          "loadKw": 2149.8,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0717
+        },
+        {
+          "tMin": 210,
+          "loadKw": 2170.2,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0723
+        },
+        {
+          "tMin": 215,
+          "loadKw": 2173.5,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0725
+        },
+        {
+          "tMin": 220,
+          "loadKw": 2081,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0694
+        },
+        {
+          "tMin": 225,
+          "loadKw": 2136.8,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0712
+        },
+        {
+          "tMin": 230,
+          "loadKw": 2082.3,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0694
+        },
+        {
+          "tMin": 235,
+          "loadKw": 2092.1,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0697
+        },
+        {
+          "tMin": 240,
+          "loadKw": 2091.1,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0697
+        },
+        {
+          "tMin": 245,
+          "loadKw": 2206.2,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0735
+        },
+        {
+          "tMin": 250,
+          "loadKw": 2106.4,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0702
+        },
+        {
+          "tMin": 255,
+          "loadKw": 2195.9,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0732
+        },
+        {
+          "tMin": 260,
+          "loadKw": 2202.6,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0734
+        },
+        {
+          "tMin": 265,
+          "loadKw": 2138.4,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0713
+        },
+        {
+          "tMin": 270,
+          "loadKw": 2202.8,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0734
+        },
+        {
+          "tMin": 275,
+          "loadKw": 2186.4,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0729
+        },
+        {
+          "tMin": 280,
+          "loadKw": 2225.6,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0742
+        },
+        {
+          "tMin": 285,
+          "loadKw": 2152.3,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0717
+        },
+        {
+          "tMin": 290,
+          "loadKw": 2237.6,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0746
+        },
+        {
+          "tMin": 295,
+          "loadKw": 2239.4,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0746
+        },
+        {
+          "tMin": 300,
+          "loadKw": 2241,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0747
+        },
+        {
+          "tMin": 305,
+          "loadKw": 2170.6,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0724
+        },
+        {
+          "tMin": 310,
+          "loadKw": 2172.8,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0724
+        },
+        {
+          "tMin": 315,
+          "loadKw": 2150.3,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0717
+        },
+        {
+          "tMin": 320,
+          "loadKw": 2195.5,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0732
+        },
+        {
+          "tMin": 325,
+          "loadKw": 2144.2,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0715
+        },
+        {
+          "tMin": 330,
+          "loadKw": 2221.8,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0741
+        },
+        {
+          "tMin": 335,
+          "loadKw": 2179.4,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0726
+        },
+        {
+          "tMin": 340,
+          "loadKw": 2166.2,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0722
+        },
+        {
+          "tMin": 345,
+          "loadKw": 2218.2,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.07390000000000001
+        },
+        {
+          "tMin": 350,
+          "loadKw": 2189.4,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.073
+        },
+        {
+          "tMin": 355,
+          "loadKw": 2148.1,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0716
+        },
+        {
+          "tMin": 360,
+          "loadKw": 2152.8,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0718
+        },
+        {
+          "tMin": 365,
+          "loadKw": 2259.4,
+          "pvKw": 36.6,
+          "soc": 0.15,
+          "carbonT": 0.07529999999999999
+        },
+        {
+          "tMin": 370,
+          "loadKw": 2208.8,
+          "pvKw": 57,
+          "soc": 0.15,
+          "carbonT": 0.0736
+        },
+        {
+          "tMin": 375,
+          "loadKw": 2157.5,
+          "pvKw": 77.5,
+          "soc": 0.15,
+          "carbonT": 0.0719
+        },
+        {
+          "tMin": 380,
+          "loadKw": 2182.2,
+          "pvKw": 81.4,
+          "soc": 0.15,
+          "carbonT": 0.0727
+        },
+        {
+          "tMin": 385,
+          "loadKw": 2175.1,
+          "pvKw": 104.4,
+          "soc": 0.15,
+          "carbonT": 0.0725
+        },
+        {
+          "tMin": 390,
+          "loadKw": 2189.7,
+          "pvKw": 97.4,
+          "soc": 0.15,
+          "carbonT": 0.073
+        },
+        {
+          "tMin": 395,
+          "loadKw": 2221.3,
+          "pvKw": 141.9,
+          "soc": 0.16119999999999998,
+          "carbonT": 0.074
+        },
+        {
+          "tMin": 400,
+          "loadKw": 2145.2,
+          "pvKw": 153,
+          "soc": 0.1721,
+          "carbonT": 0.0715
+        },
+        {
+          "tMin": 405,
+          "loadKw": 2197.5,
+          "pvKw": 169.4,
+          "soc": 0.18830000000000002,
+          "carbonT": 0.0733
+        },
+        {
+          "tMin": 410,
+          "loadKw": 2247.3,
+          "pvKw": 183.8,
+          "soc": 0.2009,
+          "carbonT": 0.07490000000000001
+        },
+        {
+          "tMin": 415,
+          "loadKw": 2203.3,
+          "pvKw": 210.3,
+          "soc": 0.21730000000000002,
+          "carbonT": 0.0734
+        },
+        {
+          "tMin": 420,
+          "loadKw": 2228,
+          "pvKw": 243.9,
+          "soc": 0.2398,
+          "carbonT": 0.07429999999999999
+        },
+        {
+          "tMin": 425,
+          "loadKw": 2228.5,
+          "pvKw": 268.5,
+          "soc": 0.2708,
+          "carbonT": 0.07429999999999999
+        },
+        {
+          "tMin": 430,
+          "loadKw": 2193,
+          "pvKw": 281.3,
+          "soc": 0.3029,
+          "carbonT": 0.0731
+        },
+        {
+          "tMin": 435,
+          "loadKw": 2217.7,
+          "pvKw": 278,
+          "soc": 0.3383,
+          "carbonT": 0.07390000000000001
+        },
+        {
+          "tMin": 440,
+          "loadKw": 2226.3,
+          "pvKw": 291,
+          "soc": 0.3777,
+          "carbonT": 0.0742
+        },
+        {
+          "tMin": 445,
+          "loadKw": 2114.9,
+          "pvKw": 333.6,
+          "soc": 0.42119999999999996,
+          "carbonT": 0.0705
+        },
+        {
+          "tMin": 450,
+          "loadKw": 2214.5,
+          "pvKw": 359.7,
+          "soc": 0.4741,
+          "carbonT": 0.07379999999999999
+        },
+        {
+          "tMin": 455,
+          "loadKw": 2144.8,
+          "pvKw": 340.2,
+          "soc": 0.5224,
+          "carbonT": 0.0715
+        },
+        {
+          "tMin": 460,
+          "loadKw": 2120.8,
+          "pvKw": 393.4,
+          "soc": 0.5756,
+          "carbonT": 0.0707
+        },
+        {
+          "tMin": 465,
+          "loadKw": 2123,
+          "pvKw": 379.2,
+          "soc": 0.6284,
+          "carbonT": 0.0708
+        },
+        {
+          "tMin": 470,
+          "loadKw": 2126.7,
+          "pvKw": 414.8,
+          "soc": 0.6874,
+          "carbonT": 0.0709
+        },
+        {
+          "tMin": 475,
+          "loadKw": 2164.3,
+          "pvKw": 417.8,
+          "soc": 0.7533,
+          "carbonT": 0.0721
+        },
+        {
+          "tMin": 480,
+          "loadKw": 2146.3,
+          "pvKw": 456.3,
+          "soc": 0.8238,
+          "carbonT": 0.0715
+        },
+        {
+          "tMin": 485,
+          "loadKw": 2135,
+          "pvKw": 443.8,
+          "soc": 0.887,
+          "carbonT": 0.0712
+        },
+        {
+          "tMin": 490,
+          "loadKw": 2096.8,
+          "pvKw": 476.2,
+          "soc": 0.95,
+          "carbonT": 0.0699
+        },
+        {
+          "tMin": 495,
+          "loadKw": 2076.4,
+          "pvKw": 490.9,
+          "soc": 0.95,
+          "carbonT": 0.0692
+        },
+        {
+          "tMin": 500,
+          "loadKw": 2110.9,
+          "pvKw": 489,
+          "soc": 0.95,
+          "carbonT": 0.0704
+        },
+        {
+          "tMin": 505,
+          "loadKw": 2078.5,
+          "pvKw": 534.3,
+          "soc": 0.95,
+          "carbonT": 0.0693
+        },
+        {
+          "tMin": 510,
+          "loadKw": 2107.3,
+          "pvKw": 542.5,
+          "soc": 0.95,
+          "carbonT": 0.0702
+        },
+        {
+          "tMin": 515,
+          "loadKw": 2169,
+          "pvKw": 539.5,
+          "soc": 0.95,
+          "carbonT": 0.0723
+        },
+        {
+          "tMin": 520,
+          "loadKw": 2057.1,
+          "pvKw": 553.6,
+          "soc": 0.95,
+          "carbonT": 0.0686
+        },
+        {
+          "tMin": 525,
+          "loadKw": 2044.5,
+          "pvKw": 559.8,
+          "soc": 0.95,
+          "carbonT": 0.0682
+        },
+        {
+          "tMin": 530,
+          "loadKw": 2129.1,
+          "pvKw": 572,
+          "soc": 0.95,
+          "carbonT": 0.071
+        },
+        {
+          "tMin": 535,
+          "loadKw": 2072,
+          "pvKw": 581.9,
+          "soc": 0.95,
+          "carbonT": 0.0691
+        },
+        {
+          "tMin": 540,
+          "loadKw": 2039.3,
+          "pvKw": 608.9,
+          "soc": 0.95,
+          "carbonT": 0.068
+        },
+        {
+          "tMin": 545,
+          "loadKw": 2088.4,
+          "pvKw": 622.1,
+          "soc": 0.95,
+          "carbonT": 0.0696
+        },
+        {
+          "tMin": 550,
+          "loadKw": 2115.2,
+          "pvKw": 650.7,
+          "soc": 0.95,
+          "carbonT": 0.0705
+        },
+        {
+          "tMin": 555,
+          "loadKw": 2003.8,
+          "pvKw": 630.5,
+          "soc": 0.95,
+          "carbonT": 0.0668
+        },
+        {
+          "tMin": 560,
+          "loadKw": 2041.5,
+          "pvKw": 665.4,
+          "soc": 0.95,
+          "carbonT": 0.0681
+        },
+        {
+          "tMin": 565,
+          "loadKw": 2106.8,
+          "pvKw": 656.7,
+          "soc": 0.95,
+          "carbonT": 0.0702
+        },
+        {
+          "tMin": 570,
+          "loadKw": 1987.3,
+          "pvKw": 665,
+          "soc": 0.95,
+          "carbonT": 0.06620000000000001
+        },
+        {
+          "tMin": 575,
+          "loadKw": 2050.2,
+          "pvKw": 668.6,
+          "soc": 0.95,
+          "carbonT": 0.0683
+        },
+        {
+          "tMin": 580,
+          "loadKw": 1998,
+          "pvKw": 709.6,
+          "soc": 0.95,
+          "carbonT": 0.06659999999999999
+        },
+        {
+          "tMin": 585,
+          "loadKw": 2076.8,
+          "pvKw": 698.3,
+          "soc": 0.95,
+          "carbonT": 0.0692
+        },
+        {
+          "tMin": 590,
+          "loadKw": 1960.8,
+          "pvKw": 707.9,
+          "soc": 0.95,
+          "carbonT": 0.0654
+        },
+        {
+          "tMin": 595,
+          "loadKw": 2016.5,
+          "pvKw": 733,
+          "soc": 0.95,
+          "carbonT": 0.06720000000000001
+        },
+        {
+          "tMin": 600,
+          "loadKw": 1984.9,
+          "pvKw": 734.8,
+          "soc": 0.95,
+          "carbonT": 0.06620000000000001
+        },
+        {
+          "tMin": 605,
+          "loadKw": 1934.1,
+          "pvKw": 731.2,
+          "soc": 0.95,
+          "carbonT": 0.0645
+        },
+        {
+          "tMin": 610,
+          "loadKw": 1993.4,
+          "pvKw": 719.3,
+          "soc": 0.95,
+          "carbonT": 0.0664
+        },
+        {
+          "tMin": 615,
+          "loadKw": 1977.4,
+          "pvKw": 741.5,
+          "soc": 0.95,
+          "carbonT": 0.0659
+        },
+        {
+          "tMin": 620,
+          "loadKw": 2023.9,
+          "pvKw": 752.5,
+          "soc": 0.95,
+          "carbonT": 0.0675
+        },
+        {
+          "tMin": 625,
+          "loadKw": 1933,
+          "pvKw": 756.1,
+          "soc": 0.95,
+          "carbonT": 0.0644
+        },
+        {
+          "tMin": 630,
+          "loadKw": 1899.4,
+          "pvKw": 756.8,
+          "soc": 0.95,
+          "carbonT": 0.0633
+        },
+        {
+          "tMin": 635,
+          "loadKw": 1978.9,
+          "pvKw": 760.1,
+          "soc": 0.95,
+          "carbonT": 0.066
+        },
+        {
+          "tMin": 640,
+          "loadKw": 1894.4,
+          "pvKw": 769.9,
+          "soc": 0.95,
+          "carbonT": 0.0631
+        },
+        {
+          "tMin": 645,
+          "loadKw": 1947.1,
+          "pvKw": 774.7,
+          "soc": 0.95,
+          "carbonT": 0.0649
+        },
+        {
+          "tMin": 650,
+          "loadKw": 1926.1,
+          "pvKw": 758.9,
+          "soc": 0.95,
+          "carbonT": 0.06420000000000001
+        },
+        {
+          "tMin": 655,
+          "loadKw": 1867.8,
+          "pvKw": 768,
+          "soc": 0.95,
+          "carbonT": 0.062299999999999994
+        },
+        {
+          "tMin": 660,
+          "loadKw": 1890.2,
+          "pvKw": 785.4,
+          "soc": 0.95,
+          "carbonT": 0.063
+        },
+        {
+          "tMin": 665,
+          "loadKw": 1896.6,
+          "pvKw": 793.9,
+          "soc": 0.95,
+          "carbonT": 0.0632
+        },
+        {
+          "tMin": 670,
+          "loadKw": 1903.8,
+          "pvKw": 775.8,
+          "soc": 0.95,
+          "carbonT": 0.0635
+        },
+        {
+          "tMin": 675,
+          "loadKw": 1927.8,
+          "pvKw": 756.6,
+          "soc": 0.95,
+          "carbonT": 0.0643
+        },
+        {
+          "tMin": 680,
+          "loadKw": 1820,
+          "pvKw": 771.5,
+          "soc": 0.95,
+          "carbonT": 0.060700000000000004
+        },
+        {
+          "tMin": 685,
+          "loadKw": 1878.2,
+          "pvKw": 781.3,
+          "soc": 0.95,
+          "carbonT": 0.0626
+        },
+        {
+          "tMin": 690,
+          "loadKw": 1858.6,
+          "pvKw": 760.5,
+          "soc": 0.95,
+          "carbonT": 0.062
+        },
+        {
+          "tMin": 695,
+          "loadKw": 1892.1,
+          "pvKw": 761.1,
+          "soc": 0.95,
+          "carbonT": 0.0631
+        },
+        {
+          "tMin": 700,
+          "loadKw": 1777.6,
+          "pvKw": 772.2,
+          "soc": 0.95,
+          "carbonT": 0.0593
+        },
+        {
+          "tMin": 705,
+          "loadKw": 1830.8,
+          "pvKw": 774.5,
+          "soc": 0.95,
+          "carbonT": 0.061
+        },
+        {
+          "tMin": 710,
+          "loadKw": 1808.7,
+          "pvKw": 757.7,
+          "soc": 0.95,
+          "carbonT": 0.0603
+        },
+        {
+          "tMin": 715,
+          "loadKw": 1833.1,
+          "pvKw": 786.2,
+          "soc": 0.95,
+          "carbonT": 0.0611
+        },
+        {
+          "tMin": 720,
+          "loadKw": 1794.7,
+          "pvKw": 748.1,
+          "soc": 0.95,
+          "carbonT": 0.0598
+        },
+        {
+          "tMin": 725,
+          "loadKw": 1839.1,
+          "pvKw": 750.4,
+          "soc": 0.95,
+          "carbonT": 0.0613
+        },
+        {
+          "tMin": 730,
+          "loadKw": 1755.5,
+          "pvKw": 759.4,
+          "soc": 0.95,
+          "carbonT": 0.0585
+        },
+        {
+          "tMin": 735,
+          "loadKw": 1818.1,
+          "pvKw": 738.9,
+          "soc": 0.95,
+          "carbonT": 0.0606
+        },
+        {
+          "tMin": 740,
+          "loadKw": 1721.9,
+          "pvKw": 731.3,
+          "soc": 0.95,
+          "carbonT": 0.0574
+        },
+        {
+          "tMin": 745,
+          "loadKw": 1729.8,
+          "pvKw": 733.2,
+          "soc": 0.95,
+          "carbonT": 0.0577
+        },
+        {
+          "tMin": 750,
+          "loadKw": 1758.6,
+          "pvKw": 748.8,
+          "soc": 0.95,
+          "carbonT": 0.0586
+        },
+        {
+          "tMin": 755,
+          "loadKw": 1723.3,
+          "pvKw": 726.6,
+          "soc": 0.95,
+          "carbonT": 0.0574
+        },
+        {
+          "tMin": 760,
+          "loadKw": 1768.5,
+          "pvKw": 727.1,
+          "soc": 0.95,
+          "carbonT": 0.059
+        },
+        {
+          "tMin": 765,
+          "loadKw": 1781.5,
+          "pvKw": 711.5,
+          "soc": 0.95,
+          "carbonT": 0.0594
+        },
+        {
+          "tMin": 770,
+          "loadKw": 1728.5,
+          "pvKw": 701.2,
+          "soc": 0.95,
+          "carbonT": 0.0576
+        },
+        {
+          "tMin": 775,
+          "loadKw": 1646.5,
+          "pvKw": 692.2,
+          "soc": 0.95,
+          "carbonT": 0.0549
+        },
+        {
+          "tMin": 780,
+          "loadKw": 1653.8,
+          "pvKw": 715.7,
+          "soc": 0.95,
+          "carbonT": 0.0551
+        },
+        {
+          "tMin": 785,
+          "loadKw": 1736.8,
+          "pvKw": 686.7,
+          "soc": 0.95,
+          "carbonT": 0.0579
+        },
+        {
+          "tMin": 790,
+          "loadKw": 1727.3,
+          "pvKw": 694.8,
+          "soc": 0.95,
+          "carbonT": 0.0576
+        },
+        {
+          "tMin": 795,
+          "loadKw": 1636.5,
+          "pvKw": 699.2,
+          "soc": 0.95,
+          "carbonT": 0.0546
+        },
+        {
+          "tMin": 800,
+          "loadKw": 1697.2,
+          "pvKw": 691.2,
+          "soc": 0.95,
+          "carbonT": 0.056600000000000004
+        },
+        {
+          "tMin": 805,
+          "loadKw": 1650.7,
+          "pvKw": 672.9,
+          "soc": 0.95,
+          "carbonT": 0.055
+        },
+        {
+          "tMin": 810,
+          "loadKw": 1687,
+          "pvKw": 673.2,
+          "soc": 0.95,
+          "carbonT": 0.0562
+        },
+        {
+          "tMin": 815,
+          "loadKw": 1690,
+          "pvKw": 658.2,
+          "soc": 0.95,
+          "carbonT": 0.056299999999999996
+        },
+        {
+          "tMin": 820,
+          "loadKw": 1580.7,
+          "pvKw": 660.6,
+          "soc": 0.95,
+          "carbonT": 0.052700000000000004
+        },
+        {
+          "tMin": 825,
+          "loadKw": 1615.6,
+          "pvKw": 647.6,
+          "soc": 0.95,
+          "carbonT": 0.053899999999999997
+        },
+        {
+          "tMin": 830,
+          "loadKw": 1590.7,
+          "pvKw": 630.9,
+          "soc": 0.95,
+          "carbonT": 0.053
+        },
+        {
+          "tMin": 835,
+          "loadKw": 1650.3,
+          "pvKw": 617.9,
+          "soc": 0.95,
+          "carbonT": 0.055
+        },
+        {
+          "tMin": 840,
+          "loadKw": 1541,
+          "pvKw": 596.8,
+          "soc": 0.95,
+          "carbonT": 0.0514
+        },
+        {
+          "tMin": 845,
+          "loadKw": 1536.5,
+          "pvKw": 583.8,
+          "soc": 0.95,
+          "carbonT": 0.0512
+        },
+        {
+          "tMin": 850,
+          "loadKw": 1644.5,
+          "pvKw": 574.7,
+          "soc": 0.95,
+          "carbonT": 0.054799999999999995
+        },
+        {
+          "tMin": 855,
+          "loadKw": 1585.1,
+          "pvKw": 572.6,
+          "soc": 0.95,
+          "carbonT": 0.0528
+        },
+        {
+          "tMin": 860,
+          "loadKw": 1594.7,
+          "pvKw": 554.4,
+          "soc": 0.95,
+          "carbonT": 0.053200000000000004
+        },
+        {
+          "tMin": 865,
+          "loadKw": 1612.5,
+          "pvKw": 551.7,
+          "soc": 0.95,
+          "carbonT": 0.0538
+        },
+        {
+          "tMin": 870,
+          "loadKw": 1572.7,
+          "pvKw": 529.1,
+          "soc": 0.95,
+          "carbonT": 0.052399999999999995
+        },
+        {
+          "tMin": 875,
+          "loadKw": 1530.6,
+          "pvKw": 516.8,
+          "soc": 0.95,
+          "carbonT": 0.051
+        },
+        {
+          "tMin": 880,
+          "loadKw": 1551.1,
+          "pvKw": 519.4,
+          "soc": 0.95,
+          "carbonT": 0.0517
+        },
+        {
+          "tMin": 885,
+          "loadKw": 1518.4,
+          "pvKw": 492,
+          "soc": 0.95,
+          "carbonT": 0.0506
+        },
+        {
+          "tMin": 890,
+          "loadKw": 1482.8,
+          "pvKw": 494.4,
+          "soc": 0.95,
+          "carbonT": 0.0494
+        },
+        {
+          "tMin": 895,
+          "loadKw": 1467,
+          "pvKw": 471.5,
+          "soc": 0.95,
+          "carbonT": 0.0489
+        },
+        {
+          "tMin": 900,
+          "loadKw": 1480.9,
+          "pvKw": 477.4,
+          "soc": 0.95,
+          "carbonT": 0.0494
+        },
+        {
+          "tMin": 905,
+          "loadKw": 1464.1,
+          "pvKw": 446.6,
+          "soc": 0.95,
+          "carbonT": 0.048799999999999996
+        },
+        {
+          "tMin": 910,
+          "loadKw": 1460.5,
+          "pvKw": 469,
+          "soc": 0.95,
+          "carbonT": 0.0487
+        },
+        {
+          "tMin": 915,
+          "loadKw": 1455.5,
+          "pvKw": 455.6,
+          "soc": 0.95,
+          "carbonT": 0.0485
+        },
+        {
+          "tMin": 920,
+          "loadKw": 1504.8,
+          "pvKw": 428.9,
+          "soc": 0.95,
+          "carbonT": 0.0502
+        },
+        {
+          "tMin": 925,
+          "loadKw": 1442.7,
+          "pvKw": 395,
+          "soc": 0.95,
+          "carbonT": 0.048100000000000004
+        },
+        {
+          "tMin": 930,
+          "loadKw": 1479.2,
+          "pvKw": 402.5,
+          "soc": 0.95,
+          "carbonT": 0.0493
+        },
+        {
+          "tMin": 935,
+          "loadKw": 1529.9,
+          "pvKw": 398.8,
+          "soc": 0.95,
+          "carbonT": 0.051
+        },
+        {
+          "tMin": 940,
+          "loadKw": 1513.6,
+          "pvKw": 381.6,
+          "soc": 0.95,
+          "carbonT": 0.0505
+        },
+        {
+          "tMin": 945,
+          "loadKw": 1513.6,
+          "pvKw": 360.8,
+          "soc": 0.95,
+          "carbonT": 0.0505
+        },
+        {
+          "tMin": 950,
+          "loadKw": 1506.6,
+          "pvKw": 342.8,
+          "soc": 0.95,
+          "carbonT": 0.0502
+        },
+        {
+          "tMin": 955,
+          "loadKw": 1477.6,
+          "pvKw": 335.7,
+          "soc": 0.95,
+          "carbonT": 0.0493
+        },
+        {
+          "tMin": 960,
+          "loadKw": 1433.3,
+          "pvKw": 339,
+          "soc": 0.95,
+          "carbonT": 0.047799999999999995
+        },
+        {
+          "tMin": 965,
+          "loadKw": 1416.2,
+          "pvKw": 320.2,
+          "soc": 0.95,
+          "carbonT": 0.047200000000000006
+        },
+        {
+          "tMin": 970,
+          "loadKw": 1483.3,
+          "pvKw": 287.2,
+          "soc": 0.95,
+          "carbonT": 0.0494
+        },
+        {
+          "tMin": 975,
+          "loadKw": 1496.4,
+          "pvKw": 287.1,
+          "soc": 0.95,
+          "carbonT": 0.0499
+        },
+        {
+          "tMin": 980,
+          "loadKw": 1454.7,
+          "pvKw": 252.2,
+          "soc": 0.95,
+          "carbonT": 0.0485
+        },
+        {
+          "tMin": 985,
+          "loadKw": 1466.4,
+          "pvKw": 262.8,
+          "soc": 0.95,
+          "carbonT": 0.0489
+        },
+        {
+          "tMin": 990,
+          "loadKw": 1441.1,
+          "pvKw": 261.1,
+          "soc": 0.95,
+          "carbonT": 0.048
+        },
+        {
+          "tMin": 995,
+          "loadKw": 1457.3,
+          "pvKw": 223.5,
+          "soc": 0.95,
+          "carbonT": 0.048600000000000004
+        },
+        {
+          "tMin": 1000,
+          "loadKw": 1459.9,
+          "pvKw": 230.3,
+          "soc": 0.95,
+          "carbonT": 0.0487
+        },
+        {
+          "tMin": 1005,
+          "loadKw": 1413,
+          "pvKw": 205.8,
+          "soc": 0.95,
+          "carbonT": 0.0471
+        },
+        {
+          "tMin": 1010,
+          "loadKw": 1394.6,
+          "pvKw": 207.7,
+          "soc": 0.95,
+          "carbonT": 0.0465
+        },
+        {
+          "tMin": 1015,
+          "loadKw": 1373.4,
+          "pvKw": 177.1,
+          "soc": 0.95,
+          "carbonT": 0.0458
+        },
+        {
+          "tMin": 1020,
+          "loadKw": 1440.6,
+          "pvKw": 168.1,
+          "soc": 0.95,
+          "carbonT": 0.048
+        },
+        {
+          "tMin": 1025,
+          "loadKw": 1410.3,
+          "pvKw": 132.1,
+          "soc": 0.95,
+          "carbonT": 0.047
+        },
+        {
+          "tMin": 1030,
+          "loadKw": 1418.9,
+          "pvKw": 141.5,
+          "soc": 0.95,
+          "carbonT": 0.047299999999999995
+        },
+        {
+          "tMin": 1035,
+          "loadKw": 1374.4,
+          "pvKw": 125.4,
+          "soc": 0.95,
+          "carbonT": 0.0458
+        },
+        {
+          "tMin": 1040,
+          "loadKw": 1380.7,
+          "pvKw": 93.8,
+          "soc": 0.95,
+          "carbonT": 0.046
+        },
+        {
+          "tMin": 1045,
+          "loadKw": 1446.7,
+          "pvKw": 82.2,
+          "soc": 0.9499,
+          "carbonT": 0.0482
+        },
+        {
+          "tMin": 1050,
+          "loadKw": 1360.4,
+          "pvKw": 65.4,
+          "soc": 0.9447000000000001,
+          "carbonT": 0.0453
+        },
+        {
+          "tMin": 1055,
+          "loadKw": 1412.8,
+          "pvKw": 86,
+          "soc": 0.95,
+          "carbonT": 0.0471
+        },
+        {
+          "tMin": 1060,
+          "loadKw": 1453.7,
+          "pvKw": 57.3,
+          "soc": 0.9451,
+          "carbonT": 0.0485
+        },
+        {
+          "tMin": 1065,
+          "loadKw": 1445.4,
+          "pvKw": 50.6,
+          "soc": 0.9384,
+          "carbonT": 0.0482
+        },
+        {
+          "tMin": 1070,
+          "loadKw": 1398.7,
+          "pvKw": 28.4,
+          "soc": 0.9261,
+          "carbonT": 0.0466
+        },
+        {
+          "tMin": 1075,
+          "loadKw": 1456.4,
+          "pvKw": 0.6,
+          "soc": 0.9148,
+          "carbonT": 0.0485
+        },
+        {
+          "tMin": 1080,
+          "loadKw": 1413.5,
+          "pvKw": 0,
+          "soc": 0.9017000000000001,
+          "carbonT": 0.0471
+        },
+        {
+          "tMin": 1085,
+          "loadKw": 1409.4,
+          "pvKw": 0,
+          "soc": 0.8921,
+          "carbonT": 0.047
+        },
+        {
+          "tMin": 1090,
+          "loadKw": 1402.2,
+          "pvKw": 0,
+          "soc": 0.8742000000000001,
+          "carbonT": 0.046700000000000005
+        },
+        {
+          "tMin": 1095,
+          "loadKw": 1447.8,
+          "pvKw": 0,
+          "soc": 0.8596,
+          "carbonT": 0.048299999999999996
+        },
+        {
+          "tMin": 1100,
+          "loadKw": 1415.2,
+          "pvKw": 0,
+          "soc": 0.8442999999999999,
+          "carbonT": 0.047200000000000006
+        },
+        {
+          "tMin": 1105,
+          "loadKw": 1439.7,
+          "pvKw": 0,
+          "soc": 0.8289,
+          "carbonT": 0.048
+        },
+        {
+          "tMin": 1110,
+          "loadKw": 1383.5,
+          "pvKw": 0,
+          "soc": 0.812,
+          "carbonT": 0.0461
+        },
+        {
+          "tMin": 1115,
+          "loadKw": 1391.2,
+          "pvKw": 0,
+          "soc": 0.7943,
+          "carbonT": 0.0464
+        },
+        {
+          "tMin": 1120,
+          "loadKw": 1386.9,
+          "pvKw": 0,
+          "soc": 0.7755,
+          "carbonT": 0.046200000000000005
+        },
+        {
+          "tMin": 1125,
+          "loadKw": 1408.6,
+          "pvKw": 0,
+          "soc": 0.7653,
+          "carbonT": 0.047
+        },
+        {
+          "tMin": 1130,
+          "loadKw": 1388.4,
+          "pvKw": 0,
+          "soc": 0.749,
+          "carbonT": 0.046299999999999994
+        },
+        {
+          "tMin": 1135,
+          "loadKw": 1401.4,
+          "pvKw": 0,
+          "soc": 0.73,
+          "carbonT": 0.046700000000000005
+        },
+        {
+          "tMin": 1140,
+          "loadKw": 1426.3,
+          "pvKw": 0,
+          "soc": 0.7169,
+          "carbonT": 0.0475
+        },
+        {
+          "tMin": 1145,
+          "loadKw": 1460,
+          "pvKw": 0,
+          "soc": 0.7022,
+          "carbonT": 0.0487
+        },
+        {
+          "tMin": 1150,
+          "loadKw": 1383.9,
+          "pvKw": 0,
+          "soc": 0.6902999999999999,
+          "carbonT": 0.0461
+        },
+        {
+          "tMin": 1155,
+          "loadKw": 1474.7,
+          "pvKw": 0,
+          "soc": 0.6787000000000001,
+          "carbonT": 0.0492
+        },
+        {
+          "tMin": 1160,
+          "loadKw": 1366.2,
+          "pvKw": 0,
+          "soc": 0.6646,
+          "carbonT": 0.0455
+        },
+        {
+          "tMin": 1165,
+          "loadKw": 1382.5,
+          "pvKw": 0,
+          "soc": 0.6511,
+          "carbonT": 0.0461
+        },
+        {
+          "tMin": 1170,
+          "loadKw": 1409,
+          "pvKw": 0,
+          "soc": 0.636,
+          "carbonT": 0.047
+        },
+        {
+          "tMin": 1175,
+          "loadKw": 1432.4,
+          "pvKw": 0,
+          "soc": 0.6239,
+          "carbonT": 0.047700000000000006
+        },
+        {
+          "tMin": 1180,
+          "loadKw": 1408.6,
+          "pvKw": 0,
+          "soc": 0.6052000000000001,
+          "carbonT": 0.047
+        },
+        {
+          "tMin": 1185,
+          "loadKw": 1396.7,
+          "pvKw": 0,
+          "soc": 0.5879,
+          "carbonT": 0.0466
+        },
+        {
+          "tMin": 1190,
+          "loadKw": 1491.7,
+          "pvKw": 0,
+          "soc": 0.5767,
+          "carbonT": 0.0497
+        },
+        {
+          "tMin": 1195,
+          "loadKw": 1426.9,
+          "pvKw": 0,
+          "soc": 0.5674,
+          "carbonT": 0.0476
+        },
+        {
+          "tMin": 1200,
+          "loadKw": 1492.3,
+          "pvKw": 0,
+          "soc": 0.5509,
+          "carbonT": 0.0497
+        },
+        {
+          "tMin": 1205,
+          "loadKw": 1408.8,
+          "pvKw": 0,
+          "soc": 0.5365,
+          "carbonT": 0.047
+        },
+        {
+          "tMin": 1210,
+          "loadKw": 1439.3,
+          "pvKw": 0,
+          "soc": 0.5226000000000001,
+          "carbonT": 0.048
+        },
+        {
+          "tMin": 1215,
+          "loadKw": 1487,
+          "pvKw": 0,
+          "soc": 0.509,
+          "carbonT": 0.0496
+        },
+        {
+          "tMin": 1220,
+          "loadKw": 1431.1,
+          "pvKw": 0,
+          "soc": 0.49810000000000004,
+          "carbonT": 0.047700000000000006
+        },
+        {
+          "tMin": 1225,
+          "loadKw": 1533.1,
+          "pvKw": 0,
+          "soc": 0.485,
+          "carbonT": 0.0511
+        },
+        {
+          "tMin": 1230,
+          "loadKw": 1539.2,
+          "pvKw": 0,
+          "soc": 0.4729,
+          "carbonT": 0.0513
+        },
+        {
+          "tMin": 1235,
+          "loadKw": 1497.6,
+          "pvKw": 0,
+          "soc": 0.4545,
+          "carbonT": 0.0499
+        },
+        {
+          "tMin": 1240,
+          "loadKw": 1549.5,
+          "pvKw": 0,
+          "soc": 0.44039999999999996,
+          "carbonT": 0.0517
+        },
+        {
+          "tMin": 1245,
+          "loadKw": 1540.7,
+          "pvKw": 0,
+          "soc": 0.42710000000000004,
+          "carbonT": 0.0514
+        },
+        {
+          "tMin": 1250,
+          "loadKw": 1445.5,
+          "pvKw": 0,
+          "soc": 0.414,
+          "carbonT": 0.0482
+        },
+        {
+          "tMin": 1255,
+          "loadKw": 1549.9,
+          "pvKw": 0,
+          "soc": 0.4024,
+          "carbonT": 0.0517
+        },
+        {
+          "tMin": 1260,
+          "loadKw": 1492.2,
+          "pvKw": 0,
+          "soc": 0.38680000000000003,
+          "carbonT": 0.0497
+        },
+        {
+          "tMin": 1265,
+          "loadKw": 1562.7,
+          "pvKw": 0,
+          "soc": 0.36719999999999997,
+          "carbonT": 0.0521
+        },
+        {
+          "tMin": 1270,
+          "loadKw": 1552.2,
+          "pvKw": 0,
+          "soc": 0.3532,
+          "carbonT": 0.0517
+        },
+        {
+          "tMin": 1275,
+          "loadKw": 1527.6,
+          "pvKw": 0,
+          "soc": 0.3397,
+          "carbonT": 0.0509
+        },
+        {
+          "tMin": 1280,
+          "loadKw": 1535.6,
+          "pvKw": 0,
+          "soc": 0.32930000000000004,
+          "carbonT": 0.0512
+        },
+        {
+          "tMin": 1285,
+          "loadKw": 1569.5,
+          "pvKw": 0,
+          "soc": 0.31660000000000005,
+          "carbonT": 0.0523
+        },
+        {
+          "tMin": 1290,
+          "loadKw": 1527.2,
+          "pvKw": 0,
+          "soc": 0.3055,
+          "carbonT": 0.0509
+        },
+        {
+          "tMin": 1295,
+          "loadKw": 1612.2,
+          "pvKw": 0,
+          "soc": 0.2898,
+          "carbonT": 0.053700000000000005
+        },
+        {
+          "tMin": 1300,
+          "loadKw": 1522.4,
+          "pvKw": 0,
+          "soc": 0.2793,
+          "carbonT": 0.0507
+        },
+        {
+          "tMin": 1305,
+          "loadKw": 1553,
+          "pvKw": 0,
+          "soc": 0.26680000000000004,
+          "carbonT": 0.0518
+        },
+        {
+          "tMin": 1310,
+          "loadKw": 1538.3,
+          "pvKw": 0,
+          "soc": 0.2558,
+          "carbonT": 0.0513
+        },
+        {
+          "tMin": 1315,
+          "loadKw": 1557,
+          "pvKw": 0,
+          "soc": 0.24209999999999998,
+          "carbonT": 0.0519
+        },
+        {
+          "tMin": 1320,
+          "loadKw": 1564.8,
+          "pvKw": 0,
+          "soc": 0.22169999999999998,
+          "carbonT": 0.0522
+        },
+        {
+          "tMin": 1325,
+          "loadKw": 1630.4,
+          "pvKw": 0,
+          "soc": 0.2033,
+          "carbonT": 0.054299999999999994
+        },
+        {
+          "tMin": 1330,
+          "loadKw": 1568.3,
+          "pvKw": 0,
+          "soc": 0.1869,
+          "carbonT": 0.0523
+        },
+        {
+          "tMin": 1335,
+          "loadKw": 1647.8,
+          "pvKw": 0,
+          "soc": 0.1744,
+          "carbonT": 0.0549
+        },
+        {
+          "tMin": 1340,
+          "loadKw": 1624.3,
+          "pvKw": 0,
+          "soc": 0.1541,
+          "carbonT": 0.0541
+        },
+        {
+          "tMin": 1345,
+          "loadKw": 1672.3,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0557
+        },
+        {
+          "tMin": 1350,
+          "loadKw": 1678,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0559
+        },
+        {
+          "tMin": 1355,
+          "loadKw": 1637.6,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0546
+        },
+        {
+          "tMin": 1360,
+          "loadKw": 1626.4,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.054200000000000005
+        },
+        {
+          "tMin": 1365,
+          "loadKw": 1721.3,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0574
+        },
+        {
+          "tMin": 1370,
+          "loadKw": 1679.4,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.056
+        },
+        {
+          "tMin": 1375,
+          "loadKw": 1629.3,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.054299999999999994
+        },
+        {
+          "tMin": 1380,
+          "loadKw": 1680.9,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.056
+        },
+        {
+          "tMin": 1385,
+          "loadKw": 1735.6,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0579
+        },
+        {
+          "tMin": 1390,
+          "loadKw": 1732.8,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0578
+        },
+        {
+          "tMin": 1395,
+          "loadKw": 1714.7,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0572
+        },
+        {
+          "tMin": 1400,
+          "loadKw": 1783.6,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0595
+        },
+        {
+          "tMin": 1405,
+          "loadKw": 1734.7,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0578
+        },
+        {
+          "tMin": 1410,
+          "loadKw": 1715.1,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0572
+        },
+        {
+          "tMin": 1415,
+          "loadKw": 1780.6,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0594
+        },
+        {
+          "tMin": 1420,
+          "loadKw": 1720,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0573
+        },
+        {
+          "tMin": 1425,
+          "loadKw": 1772.2,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0591
+        },
+        {
+          "tMin": 1430,
+          "loadKw": 1796.3,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0599
+        },
+        {
+          "tMin": 1435,
+          "loadKw": 1786.8,
+          "pvKw": 0,
+          "soc": 0.15,
+          "carbonT": 0.0596
+        }
+      ]
+    },
+    {
+      "id": "energy-7d-1h",
+      "granularity": "1h",
+      "sampleCount": 168,
+      "originIso": "2026-07-20T00:00:00+08:00",
+      "referenceIso": "2026-07-27T00:00:00+08:00",
+      "timeDirection": "historical",
+      "window": "rolling_7d",
+      "fixedSeed": 20260727,
+      "samples": [
+        {
+          "tMin": 0,
+          "loadKw": 1828.2,
+          "pvKw": 0,
+          "soc": 0.6066,
+          "carbonT": 0.7313
+        },
+        {
+          "tMin": 60,
+          "loadKw": 1923.1,
+          "pvKw": 0,
+          "soc": 0.5828,
+          "carbonT": 0.7692
+        },
+        {
+          "tMin": 120,
+          "loadKw": 2000.1,
+          "pvKw": 0,
+          "soc": 0.559,
+          "carbonT": 0.8
+        },
+        {
+          "tMin": 180,
+          "loadKw": 2125.2,
+          "pvKw": 0,
+          "soc": 0.5415,
+          "carbonT": 0.8501000000000001
+        },
+        {
+          "tMin": 240,
+          "loadKw": 2121.7,
+          "pvKw": 0,
+          "soc": 0.525,
+          "carbonT": 0.8487
+        },
+        {
+          "tMin": 300,
+          "loadKw": 2237.1,
+          "pvKw": 0,
+          "soc": 0.5028,
+          "carbonT": 0.8947999999999999
+        },
+        {
+          "tMin": 360,
+          "loadKw": 2204.3,
+          "pvKw": 0,
+          "soc": 0.4807,
+          "carbonT": 0.8817
+        },
+        {
+          "tMin": 420,
+          "loadKw": 2212.7,
+          "pvKw": 219.9,
+          "soc": 0.5026,
+          "carbonT": 0.8851
+        },
+        {
+          "tMin": 480,
+          "loadKw": 2096.4,
+          "pvKw": 406.9,
+          "soc": 0.5641,
+          "carbonT": 0.8386
+        },
+        {
+          "tMin": 540,
+          "loadKw": 2027.4,
+          "pvKw": 567,
+          "soc": 0.6566000000000001,
+          "carbonT": 0.811
+        },
+        {
+          "tMin": 600,
+          "loadKw": 1940.7,
+          "pvKw": 691.2,
+          "soc": 0.7733,
+          "carbonT": 0.7763
+        },
+        {
+          "tMin": 660,
+          "loadKw": 1929,
+          "pvKw": 773.7,
+          "soc": 0.9135,
+          "carbonT": 0.7716000000000001
+        },
+        {
+          "tMin": 720,
+          "loadKw": 1747.7,
+          "pvKw": 826.3,
+          "soc": 0.95,
+          "carbonT": 0.6991
+        },
+        {
+          "tMin": 780,
+          "loadKw": 1733,
+          "pvKw": 794.8,
+          "soc": 0.95,
+          "carbonT": 0.6932
+        },
+        {
+          "tMin": 840,
+          "loadKw": 1597.3,
+          "pvKw": 719.1,
+          "soc": 0.95,
+          "carbonT": 0.6389
+        },
+        {
+          "tMin": 900,
+          "loadKw": 1523.1,
+          "pvKw": 609.1,
+          "soc": 0.95,
+          "carbonT": 0.6092000000000001
+        },
+        {
+          "tMin": 960,
+          "loadKw": 1416.8,
+          "pvKw": 431.2,
+          "soc": 0.95,
+          "carbonT": 0.5667000000000001
+        },
+        {
+          "tMin": 1020,
+          "loadKw": 1421.5,
+          "pvKw": 218.8,
+          "soc": 0.95,
+          "carbonT": 0.5686
+        },
+        {
+          "tMin": 1080,
+          "loadKw": 1387.5,
+          "pvKw": 0,
+          "soc": 0.94,
+          "carbonT": 0.555
+        },
+        {
+          "tMin": 1140,
+          "loadKw": 1462.6,
+          "pvKw": 0,
+          "soc": 0.9208,
+          "carbonT": 0.585
+        },
+        {
+          "tMin": 1200,
+          "loadKw": 1404.2,
+          "pvKw": 0,
+          "soc": 0.9103,
+          "carbonT": 0.5617000000000001
+        },
+        {
+          "tMin": 1260,
+          "loadKw": 1471.5,
+          "pvKw": 0,
+          "soc": 0.8987999999999999,
+          "carbonT": 0.5886
+        },
+        {
+          "tMin": 1320,
+          "loadKw": 1605.8,
+          "pvKw": 0,
+          "soc": 0.8827,
+          "carbonT": 0.6423
+        },
+        {
+          "tMin": 1380,
+          "loadKw": 1749.7,
+          "pvKw": 0,
+          "soc": 0.8691,
+          "carbonT": 0.6999
+        },
+        {
+          "tMin": 1440,
+          "loadKw": 1807.6,
+          "pvKw": 0,
+          "soc": 0.853,
+          "carbonT": 0.723
+        },
+        {
+          "tMin": 1500,
+          "loadKw": 1856.7,
+          "pvKw": 0,
+          "soc": 0.8382999999999999,
+          "carbonT": 0.7427
+        },
+        {
+          "tMin": 1560,
+          "loadKw": 2015.2,
+          "pvKw": 0,
+          "soc": 0.814,
+          "carbonT": 0.8061
+        },
+        {
+          "tMin": 1620,
+          "loadKw": 2091,
+          "pvKw": 0,
+          "soc": 0.7935,
+          "carbonT": 0.8364
+        },
+        {
+          "tMin": 1680,
+          "loadKw": 2204.6,
+          "pvKw": 0,
+          "soc": 0.7737999999999999,
+          "carbonT": 0.8817999999999999
+        },
+        {
+          "tMin": 1740,
+          "loadKw": 2203.2,
+          "pvKw": 0,
+          "soc": 0.7516,
+          "carbonT": 0.8813
+        },
+        {
+          "tMin": 1800,
+          "loadKw": 2220.5,
+          "pvKw": 0,
+          "soc": 0.7322000000000001,
+          "carbonT": 0.8882000000000001
+        },
+        {
+          "tMin": 1860,
+          "loadKw": 2191.2,
+          "pvKw": 248.2,
+          "soc": 0.7587999999999999,
+          "carbonT": 0.8765
+        },
+        {
+          "tMin": 1920,
+          "loadKw": 2195.9,
+          "pvKw": 442.8,
+          "soc": 0.8275,
+          "carbonT": 0.8784
+        },
+        {
+          "tMin": 1980,
+          "loadKw": 2068.3,
+          "pvKw": 647.3,
+          "soc": 0.9382,
+          "carbonT": 0.8272999999999999
+        },
+        {
+          "tMin": 2040,
+          "loadKw": 1987,
+          "pvKw": 777.1,
+          "soc": 0.95,
+          "carbonT": 0.7948
+        },
+        {
+          "tMin": 2100,
+          "loadKw": 1856.2,
+          "pvKw": 883.5,
+          "soc": 0.95,
+          "carbonT": 0.7425
+        },
+        {
+          "tMin": 2160,
+          "loadKw": 1802.3,
+          "pvKw": 885.1,
+          "soc": 0.95,
+          "carbonT": 0.7209
+        },
+        {
+          "tMin": 2220,
+          "loadKw": 1656.4,
+          "pvKw": 850.3,
+          "soc": 0.95,
+          "carbonT": 0.6626000000000001
+        },
+        {
+          "tMin": 2280,
+          "loadKw": 1641.9,
+          "pvKw": 788.3,
+          "soc": 0.95,
+          "carbonT": 0.6567999999999999
+        },
+        {
+          "tMin": 2340,
+          "loadKw": 1529.3,
+          "pvKw": 625.1,
+          "soc": 0.95,
+          "carbonT": 0.6117
+        },
+        {
+          "tMin": 2400,
+          "loadKw": 1462.4,
+          "pvKw": 429.9,
+          "soc": 0.95,
+          "carbonT": 0.585
+        },
+        {
+          "tMin": 2460,
+          "loadKw": 1471.9,
+          "pvKw": 224.2,
+          "soc": 0.95,
+          "carbonT": 0.5888
+        },
+        {
+          "tMin": 2520,
+          "loadKw": 1353.8,
+          "pvKw": 0,
+          "soc": 0.9395,
+          "carbonT": 0.5415
+        },
+        {
+          "tMin": 2580,
+          "loadKw": 1438.9,
+          "pvKw": 0,
+          "soc": 0.9237000000000001,
+          "carbonT": 0.5756
+        },
+        {
+          "tMin": 2640,
+          "loadKw": 1436.6,
+          "pvKw": 0,
+          "soc": 0.9097999999999999,
+          "carbonT": 0.5746
+        },
+        {
+          "tMin": 2700,
+          "loadKw": 1524.5,
+          "pvKw": 0,
+          "soc": 0.8962,
+          "carbonT": 0.6098
+        },
+        {
+          "tMin": 2760,
+          "loadKw": 1653,
+          "pvKw": 0,
+          "soc": 0.8784,
+          "carbonT": 0.6612
+        },
+        {
+          "tMin": 2820,
+          "loadKw": 1727.6,
+          "pvKw": 0,
+          "soc": 0.8634,
+          "carbonT": 0.691
+        },
+        {
+          "tMin": 2880,
+          "loadKw": 1757.5,
+          "pvKw": 0,
+          "soc": 0.8473999999999999,
+          "carbonT": 0.703
+        },
+        {
+          "tMin": 2940,
+          "loadKw": 1918.7,
+          "pvKw": 0,
+          "soc": 0.8267,
+          "carbonT": 0.7675
+        },
+        {
+          "tMin": 3000,
+          "loadKw": 2017.7,
+          "pvKw": 0,
+          "soc": 0.8082,
+          "carbonT": 0.8071
+        },
+        {
+          "tMin": 3060,
+          "loadKw": 2103.3,
+          "pvKw": 0,
+          "soc": 0.7845,
+          "carbonT": 0.8412999999999999
+        },
+        {
+          "tMin": 3120,
+          "loadKw": 2197.2,
+          "pvKw": 0,
+          "soc": 0.7621,
+          "carbonT": 0.8789
+        },
+        {
+          "tMin": 3180,
+          "loadKw": 2205.4,
+          "pvKw": 0,
+          "soc": 0.739,
+          "carbonT": 0.8822000000000001
+        },
+        {
+          "tMin": 3240,
+          "loadKw": 2195.5,
+          "pvKw": 0,
+          "soc": 0.7166,
+          "carbonT": 0.8782000000000001
+        },
+        {
+          "tMin": 3300,
+          "loadKw": 2162.5,
+          "pvKw": 216.1,
+          "soc": 0.7366,
+          "carbonT": 0.865
+        },
+        {
+          "tMin": 3360,
+          "loadKw": 2096.6,
+          "pvKw": 458.4,
+          "soc": 0.8071,
+          "carbonT": 0.8386
+        },
+        {
+          "tMin": 3420,
+          "loadKw": 2075.3,
+          "pvKw": 634.9,
+          "soc": 0.9182,
+          "carbonT": 0.8301000000000001
+        },
+        {
+          "tMin": 3480,
+          "loadKw": 2032.4,
+          "pvKw": 757.1,
+          "soc": 0.95,
+          "carbonT": 0.813
+        },
+        {
+          "tMin": 3540,
+          "loadKw": 1891.2,
+          "pvKw": 834.6,
+          "soc": 0.95,
+          "carbonT": 0.7565
+        },
+        {
+          "tMin": 3600,
+          "loadKw": 1767.9,
+          "pvKw": 872.4,
+          "soc": 0.95,
+          "carbonT": 0.7072
+        },
+        {
+          "tMin": 3660,
+          "loadKw": 1746.1,
+          "pvKw": 826.1,
+          "soc": 0.95,
+          "carbonT": 0.6984
+        },
+        {
+          "tMin": 3720,
+          "loadKw": 1603.5,
+          "pvKw": 749.2,
+          "soc": 0.95,
+          "carbonT": 0.6414
+        },
+        {
+          "tMin": 3780,
+          "loadKw": 1460.3,
+          "pvKw": 613.3,
+          "soc": 0.95,
+          "carbonT": 0.5841000000000001
+        },
+        {
+          "tMin": 3840,
+          "loadKw": 1436.7,
+          "pvKw": 417.9,
+          "soc": 0.95,
+          "carbonT": 0.5747000000000001
+        },
+        {
+          "tMin": 3900,
+          "loadKw": 1378.8,
+          "pvKw": 229.7,
+          "soc": 0.95,
+          "carbonT": 0.5515
+        },
+        {
+          "tMin": 3960,
+          "loadKw": 1451.8,
+          "pvKw": 0,
+          "soc": 0.931,
+          "carbonT": 0.5807
+        },
+        {
+          "tMin": 4020,
+          "loadKw": 1380.1,
+          "pvKw": 0,
+          "soc": 0.9208999999999999,
+          "carbonT": 0.552
+        },
+        {
+          "tMin": 4080,
+          "loadKw": 1464.2,
+          "pvKw": 0,
+          "soc": 0.9097999999999999,
+          "carbonT": 0.5857
+        },
+        {
+          "tMin": 4140,
+          "loadKw": 1556.8,
+          "pvKw": 0,
+          "soc": 0.8904,
+          "carbonT": 0.6227
+        },
+        {
+          "tMin": 4200,
+          "loadKw": 1631.6,
+          "pvKw": 0,
+          "soc": 0.8709,
+          "carbonT": 0.6526000000000001
+        },
+        {
+          "tMin": 4260,
+          "loadKw": 1733.7,
+          "pvKw": 0,
+          "soc": 0.8503999999999999,
+          "carbonT": 0.6935
+        },
+        {
+          "tMin": 4320,
+          "loadKw": 1796.1,
+          "pvKw": 0,
+          "soc": 0.8292999999999999,
+          "carbonT": 0.7183999999999999
+        },
+        {
+          "tMin": 4380,
+          "loadKw": 1936.7,
+          "pvKw": 0,
+          "soc": 0.8102,
+          "carbonT": 0.7747
+        },
+        {
+          "tMin": 4440,
+          "loadKw": 2036.5,
+          "pvKw": 0,
+          "soc": 0.792,
+          "carbonT": 0.8146
+        },
+        {
+          "tMin": 4500,
+          "loadKw": 2044.6,
+          "pvKw": 0,
+          "soc": 0.7694,
+          "carbonT": 0.8178
+        },
+        {
+          "tMin": 4560,
+          "loadKw": 2190.9,
+          "pvKw": 0,
+          "soc": 0.7427,
+          "carbonT": 0.8764
+        },
+        {
+          "tMin": 4620,
+          "loadKw": 2229.9,
+          "pvKw": 0,
+          "soc": 0.718,
+          "carbonT": 0.892
+        },
+        {
+          "tMin": 4680,
+          "loadKw": 2208.9,
+          "pvKw": 0,
+          "soc": 0.697,
+          "carbonT": 0.8836
+        },
+        {
+          "tMin": 4740,
+          "loadKw": 2136.8,
+          "pvKw": 209.8,
+          "soc": 0.7162000000000001,
+          "carbonT": 0.8547
+        },
+        {
+          "tMin": 4800,
+          "loadKw": 2188.8,
+          "pvKw": 395.2,
+          "soc": 0.7692,
+          "carbonT": 0.8755
+        },
+        {
+          "tMin": 4860,
+          "loadKw": 2063.8,
+          "pvKw": 543.6,
+          "soc": 0.8598,
+          "carbonT": 0.8255
+        },
+        {
+          "tMin": 4920,
+          "loadKw": 1945,
+          "pvKw": 673.3,
+          "soc": 0.95,
+          "carbonT": 0.778
+        },
+        {
+          "tMin": 4980,
+          "loadKw": 1919.6,
+          "pvKw": 752.8,
+          "soc": 0.95,
+          "carbonT": 0.7677999999999999
+        },
+        {
+          "tMin": 5040,
+          "loadKw": 1826.8,
+          "pvKw": 763.3,
+          "soc": 0.95,
+          "carbonT": 0.7307
+        },
+        {
+          "tMin": 5100,
+          "loadKw": 1668.1,
+          "pvKw": 715.2,
+          "soc": 0.95,
+          "carbonT": 0.6672
+        },
+        {
+          "tMin": 5160,
+          "loadKw": 1590,
+          "pvKw": 661,
+          "soc": 0.95,
+          "carbonT": 0.636
+        },
+        {
+          "tMin": 5220,
+          "loadKw": 1548.4,
+          "pvKw": 534.7,
+          "soc": 0.95,
+          "carbonT": 0.6194
+        },
+        {
+          "tMin": 5280,
+          "loadKw": 1468.6,
+          "pvKw": 379.3,
+          "soc": 0.95,
+          "carbonT": 0.5873999999999999
+        },
+        {
+          "tMin": 5340,
+          "loadKw": 1382.1,
+          "pvKw": 194.6,
+          "soc": 0.95,
+          "carbonT": 0.5528
+        },
+        {
+          "tMin": 5400,
+          "loadKw": 1424.3,
+          "pvKw": 0,
+          "soc": 0.933,
+          "carbonT": 0.5697000000000001
+        },
+        {
+          "tMin": 5460,
+          "loadKw": 1415.8,
+          "pvKw": 0,
+          "soc": 0.922,
+          "carbonT": 0.5662999999999999
+        },
+        {
+          "tMin": 5520,
+          "loadKw": 1395.9,
+          "pvKw": 0,
+          "soc": 0.9092,
+          "carbonT": 0.5584
+        },
+        {
+          "tMin": 5580,
+          "loadKw": 1561.4,
+          "pvKw": 0,
+          "soc": 0.8921,
+          "carbonT": 0.6246
+        },
+        {
+          "tMin": 5640,
+          "loadKw": 1591.3,
+          "pvKw": 0,
+          "soc": 0.8746,
+          "carbonT": 0.6365
+        },
+        {
+          "tMin": 5700,
+          "loadKw": 1645.9,
+          "pvKw": 0,
+          "soc": 0.8547,
+          "carbonT": 0.6584
+        },
+        {
+          "tMin": 5760,
+          "loadKw": 1792.7,
+          "pvKw": 0,
+          "soc": 0.8362999999999999,
+          "carbonT": 0.7171000000000001
+        },
+        {
+          "tMin": 5820,
+          "loadKw": 1937.9,
+          "pvKw": 0,
+          "soc": 0.8172999999999999,
+          "carbonT": 0.7752
+        },
+        {
+          "tMin": 5880,
+          "loadKw": 1978.2,
+          "pvKw": 0,
+          "soc": 0.796,
+          "carbonT": 0.7913
+        },
+        {
+          "tMin": 5940,
+          "loadKw": 2058.9,
+          "pvKw": 0,
+          "soc": 0.774,
+          "carbonT": 0.8236
+        },
+        {
+          "tMin": 6000,
+          "loadKw": 2195,
+          "pvKw": 0,
+          "soc": 0.75,
+          "carbonT": 0.878
+        },
+        {
+          "tMin": 6060,
+          "loadKw": 2207.6,
+          "pvKw": 0,
+          "soc": 0.725,
+          "carbonT": 0.883
+        },
+        {
+          "tMin": 6120,
+          "loadKw": 2155.9,
+          "pvKw": 0,
+          "soc": 0.7008,
+          "carbonT": 0.8623999999999999
+        },
+        {
+          "tMin": 6180,
+          "loadKw": 2146.4,
+          "pvKw": 190.6,
+          "soc": 0.7167,
+          "carbonT": 0.8586
+        },
+        {
+          "tMin": 6240,
+          "loadKw": 2204.8,
+          "pvKw": 336.1,
+          "soc": 0.762,
+          "carbonT": 0.8819
+        },
+        {
+          "tMin": 6300,
+          "loadKw": 2070.9,
+          "pvKw": 490.9,
+          "soc": 0.835,
+          "carbonT": 0.8284
+        },
+        {
+          "tMin": 6360,
+          "loadKw": 2010.2,
+          "pvKw": 558.3,
+          "soc": 0.9231,
+          "carbonT": 0.8041
+        },
+        {
+          "tMin": 6420,
+          "loadKw": 1897.4,
+          "pvKw": 639.2,
+          "soc": 0.95,
+          "carbonT": 0.759
+        },
+        {
+          "tMin": 6480,
+          "loadKw": 1818.6,
+          "pvKw": 667.4,
+          "soc": 0.95,
+          "carbonT": 0.7273999999999999
+        },
+        {
+          "tMin": 6540,
+          "loadKw": 1641.1,
+          "pvKw": 618.1,
+          "soc": 0.95,
+          "carbonT": 0.6564
+        },
+        {
+          "tMin": 6600,
+          "loadKw": 1622,
+          "pvKw": 580.7,
+          "soc": 0.95,
+          "carbonT": 0.6487999999999999
+        },
+        {
+          "tMin": 6660,
+          "loadKw": 1517.6,
+          "pvKw": 475.5,
+          "soc": 0.95,
+          "carbonT": 0.607
+        },
+        {
+          "tMin": 6720,
+          "loadKw": 1512,
+          "pvKw": 319,
+          "soc": 0.95,
+          "carbonT": 0.6048
+        },
+        {
+          "tMin": 6780,
+          "loadKw": 1374.7,
+          "pvKw": 148.3,
+          "soc": 0.95,
+          "carbonT": 0.5498999999999999
+        },
+        {
+          "tMin": 6840,
+          "loadKw": 1423.9,
+          "pvKw": 0,
+          "soc": 0.9332,
+          "carbonT": 0.5696
+        },
+        {
+          "tMin": 6900,
+          "loadKw": 1444,
+          "pvKw": 0,
+          "soc": 0.9204,
+          "carbonT": 0.5776
+        },
+        {
+          "tMin": 6960,
+          "loadKw": 1490.3,
+          "pvKw": 0,
+          "soc": 0.9016000000000001,
+          "carbonT": 0.5961000000000001
+        },
+        {
+          "tMin": 7020,
+          "loadKw": 1492.8,
+          "pvKw": 0,
+          "soc": 0.886,
+          "carbonT": 0.5971000000000001
+        },
+        {
+          "tMin": 7080,
+          "loadKw": 1650.6,
+          "pvKw": 0,
+          "soc": 0.8672000000000001,
+          "carbonT": 0.6602
+        },
+        {
+          "tMin": 7140,
+          "loadKw": 1637.4,
+          "pvKw": 0,
+          "soc": 0.8491000000000001,
+          "carbonT": 0.655
+        },
+        {
+          "tMin": 7200,
+          "loadKw": 1807.3,
+          "pvKw": 0,
+          "soc": 0.835,
+          "carbonT": 0.7229
+        },
+        {
+          "tMin": 7260,
+          "loadKw": 1947.4,
+          "pvKw": 0,
+          "soc": 0.8151,
+          "carbonT": 0.779
+        },
+        {
+          "tMin": 7320,
+          "loadKw": 1996,
+          "pvKw": 0,
+          "soc": 0.7995,
+          "carbonT": 0.7984
+        },
+        {
+          "tMin": 7380,
+          "loadKw": 2056.1,
+          "pvKw": 0,
+          "soc": 0.7747999999999999,
+          "carbonT": 0.8224
+        },
+        {
+          "tMin": 7440,
+          "loadKw": 2164,
+          "pvKw": 0,
+          "soc": 0.7545,
+          "carbonT": 0.8656
+        },
+        {
+          "tMin": 7500,
+          "loadKw": 2228.1,
+          "pvKw": 0,
+          "soc": 0.7349,
+          "carbonT": 0.8912
+        },
+        {
+          "tMin": 7560,
+          "loadKw": 2223.8,
+          "pvKw": 0,
+          "soc": 0.7143999999999999,
+          "carbonT": 0.8895
+        },
+        {
+          "tMin": 7620,
+          "loadKw": 2201.4,
+          "pvKw": 150,
+          "soc": 0.7261,
+          "carbonT": 0.8806
+        },
+        {
+          "tMin": 7680,
+          "loadKw": 2176,
+          "pvKw": 310.2,
+          "soc": 0.7656000000000001,
+          "carbonT": 0.8704
+        },
+        {
+          "tMin": 7740,
+          "loadKw": 2027.9,
+          "pvKw": 434.4,
+          "soc": 0.8357,
+          "carbonT": 0.8112
+        },
+        {
+          "tMin": 7800,
+          "loadKw": 2033.3,
+          "pvKw": 548.3,
+          "soc": 0.9217000000000001,
+          "carbonT": 0.8132999999999999
+        },
+        {
+          "tMin": 7860,
+          "loadKw": 1856.7,
+          "pvKw": 610.6,
+          "soc": 0.95,
+          "carbonT": 0.7427
+        },
+        {
+          "tMin": 7920,
+          "loadKw": 1784,
+          "pvKw": 629.9,
+          "soc": 0.95,
+          "carbonT": 0.7136
+        },
+        {
+          "tMin": 7980,
+          "loadKw": 1641.1,
+          "pvKw": 611.4,
+          "soc": 0.95,
+          "carbonT": 0.6564
+        },
+        {
+          "tMin": 8040,
+          "loadKw": 1553.3,
+          "pvKw": 534.6,
+          "soc": 0.95,
+          "carbonT": 0.6213
+        },
+        {
+          "tMin": 8100,
+          "loadKw": 1542.3,
+          "pvKw": 447.2,
+          "soc": 0.95,
+          "carbonT": 0.6169
+        },
+        {
+          "tMin": 8160,
+          "loadKw": 1463.1,
+          "pvKw": 332.2,
+          "soc": 0.95,
+          "carbonT": 0.5852
+        },
+        {
+          "tMin": 8220,
+          "loadKw": 1439.2,
+          "pvKw": 161,
+          "soc": 0.95,
+          "carbonT": 0.5757000000000001
+        },
+        {
+          "tMin": 8280,
+          "loadKw": 1386.8,
+          "pvKw": 0,
+          "soc": 0.9317000000000001,
+          "carbonT": 0.5547000000000001
+        },
+        {
+          "tMin": 8340,
+          "loadKw": 1419.6,
+          "pvKw": 0,
+          "soc": 0.921,
+          "carbonT": 0.5678
+        },
+        {
+          "tMin": 8400,
+          "loadKw": 1406.4,
+          "pvKw": 0,
+          "soc": 0.9054,
+          "carbonT": 0.5626
+        },
+        {
+          "tMin": 8460,
+          "loadKw": 1550.6,
+          "pvKw": 0,
+          "soc": 0.8879,
+          "carbonT": 0.6202000000000001
+        },
+        {
+          "tMin": 8520,
+          "loadKw": 1591.1,
+          "pvKw": 0,
+          "soc": 0.8692000000000001,
+          "carbonT": 0.6364
+        },
+        {
+          "tMin": 8580,
+          "loadKw": 1689.1,
+          "pvKw": 0,
+          "soc": 0.8505,
+          "carbonT": 0.6756
+        },
+        {
+          "tMin": 8640,
+          "loadKw": 1803.9,
+          "pvKw": 0,
+          "soc": 0.8352,
+          "carbonT": 0.7216
+        },
+        {
+          "tMin": 8700,
+          "loadKw": 1934.1,
+          "pvKw": 0,
+          "soc": 0.8179,
+          "carbonT": 0.7736000000000001
+        },
+        {
+          "tMin": 8760,
+          "loadKw": 1964.2,
+          "pvKw": 0,
+          "soc": 0.7967000000000001,
+          "carbonT": 0.7857000000000001
+        },
+        {
+          "tMin": 8820,
+          "loadKw": 2048,
+          "pvKw": 0,
+          "soc": 0.7756000000000001,
+          "carbonT": 0.8192
+        },
+        {
+          "tMin": 8880,
+          "loadKw": 2177.3,
+          "pvKw": 0,
+          "soc": 0.756,
+          "carbonT": 0.8709
+        },
+        {
+          "tMin": 8940,
+          "loadKw": 2140.6,
+          "pvKw": 0,
+          "soc": 0.7342000000000001,
+          "carbonT": 0.8562000000000001
+        },
+        {
+          "tMin": 9000,
+          "loadKw": 2247.2,
+          "pvKw": 0,
+          "soc": 0.7122,
+          "carbonT": 0.8989
+        },
+        {
+          "tMin": 9060,
+          "loadKw": 2214.8,
+          "pvKw": 180.7,
+          "soc": 0.7295,
+          "carbonT": 0.8859
+        },
+        {
+          "tMin": 9120,
+          "loadKw": 2090.1,
+          "pvKw": 336,
+          "soc": 0.7803,
+          "carbonT": 0.836
+        },
+        {
+          "tMin": 9180,
+          "loadKw": 2053.6,
+          "pvKw": 492.3,
+          "soc": 0.856,
+          "carbonT": 0.8214
+        },
+        {
+          "tMin": 9240,
+          "loadKw": 2037.6,
+          "pvKw": 613.8,
+          "soc": 0.95,
+          "carbonT": 0.815
+        },
+        {
+          "tMin": 9300,
+          "loadKw": 1900.4,
+          "pvKw": 660.1,
+          "soc": 0.95,
+          "carbonT": 0.7602000000000001
+        },
+        {
+          "tMin": 9360,
+          "loadKw": 1787.9,
+          "pvKw": 707,
+          "soc": 0.95,
+          "carbonT": 0.7152000000000001
+        },
+        {
+          "tMin": 9420,
+          "loadKw": 1696.4,
+          "pvKw": 705.9,
+          "soc": 0.95,
+          "carbonT": 0.6786
+        },
+        {
+          "tMin": 9480,
+          "loadKw": 1606.1,
+          "pvKw": 612.2,
+          "soc": 0.95,
+          "carbonT": 0.6424
+        },
+        {
+          "tMin": 9540,
+          "loadKw": 1537.5,
+          "pvKw": 528.7,
+          "soc": 0.95,
+          "carbonT": 0.615
+        },
+        {
+          "tMin": 9600,
+          "loadKw": 1420.9,
+          "pvKw": 372.4,
+          "soc": 0.95,
+          "carbonT": 0.5684
+        },
+        {
+          "tMin": 9660,
+          "loadKw": 1414.4,
+          "pvKw": 177.2,
+          "soc": 0.95,
+          "carbonT": 0.5658
+        },
+        {
+          "tMin": 9720,
+          "loadKw": 1361.6,
+          "pvKw": 0,
+          "soc": 0.9388,
+          "carbonT": 0.5446
+        },
+        {
+          "tMin": 9780,
+          "loadKw": 1451.7,
+          "pvKw": 0,
+          "soc": 0.9228,
+          "carbonT": 0.5807
+        },
+        {
+          "tMin": 9840,
+          "loadKw": 1452.1,
+          "pvKw": 0,
+          "soc": 0.9118999999999999,
+          "carbonT": 0.5808
+        },
+        {
+          "tMin": 9900,
+          "loadKw": 1521.4,
+          "pvKw": 0,
+          "soc": 0.8963,
+          "carbonT": 0.6086
+        },
+        {
+          "tMin": 9960,
+          "loadKw": 1546.9,
+          "pvKw": 0,
+          "soc": 0.8804,
+          "carbonT": 0.6187999999999999
+        },
+        {
+          "tMin": 10020,
+          "loadKw": 1711.1,
+          "pvKw": 0,
+          "soc": 0.8682000000000001,
+          "carbonT": 0.6844
+        }
+      ]
+    },
+    {
+      "id": "energy-30d-1d",
+      "granularity": "1d",
+      "sampleCount": 30,
+      "originIso": "2026-06-27T00:00:00+08:00",
+      "referenceIso": "2026-07-27T00:00:00+08:00",
+      "timeDirection": "historical",
+      "window": "rolling_30d",
+      "fixedSeed": 20260727,
+      "samples": [
+        {
+          "tMin": 0,
+          "loadKw": 1581.5,
+          "pvKw": 157.8,
+          "soc": 0.6327,
+          "carbonT": 15.1824
+        },
+        {
+          "tMin": 1440,
+          "loadKw": 1635.9,
+          "pvKw": 161.5,
+          "soc": 0.6521,
+          "carbonT": 15.704600000000001
+        },
+        {
+          "tMin": 2880,
+          "loadKw": 1603.9,
+          "pvKw": 171.2,
+          "soc": 0.6742,
+          "carbonT": 15.3974
+        },
+        {
+          "tMin": 4320,
+          "loadKw": 1657.9,
+          "pvKw": 160.9,
+          "soc": 0.6884,
+          "carbonT": 15.915799999999999
+        },
+        {
+          "tMin": 5760,
+          "loadKw": 1660.7,
+          "pvKw": 180.3,
+          "soc": 0.7092999999999999,
+          "carbonT": 15.9427
+        },
+        {
+          "tMin": 7200,
+          "loadKw": 1666.2,
+          "pvKw": 186.4,
+          "soc": 0.7268,
+          "carbonT": 15.9955
+        },
+        {
+          "tMin": 8640,
+          "loadKw": 1674.5,
+          "pvKw": 179.9,
+          "soc": 0.7457,
+          "carbonT": 16.075200000000002
+        },
+        {
+          "tMin": 10080,
+          "loadKw": 1677.3,
+          "pvKw": 183.9,
+          "soc": 0.7643,
+          "carbonT": 16.1021
+        },
+        {
+          "tMin": 11520,
+          "loadKw": 1673.7,
+          "pvKw": 174,
+          "soc": 0.7836000000000001,
+          "carbonT": 16.0675
+        },
+        {
+          "tMin": 12960,
+          "loadKw": 1733.2,
+          "pvKw": 187,
+          "soc": 0.8002999999999999,
+          "carbonT": 16.6387
+        },
+        {
+          "tMin": 14400,
+          "loadKw": 1674,
+          "pvKw": 178.6,
+          "soc": 0.8175,
+          "carbonT": 16.0704
+        },
+        {
+          "tMin": 15840,
+          "loadKw": 1656.6,
+          "pvKw": 178.8,
+          "soc": 0.8332999999999999,
+          "carbonT": 15.9034
+        },
+        {
+          "tMin": 17280,
+          "loadKw": 1639.8,
+          "pvKw": 159.7,
+          "soc": 0.846,
+          "carbonT": 15.7421
+        },
+        {
+          "tMin": 18720,
+          "loadKw": 1653.1,
+          "pvKw": 160.4,
+          "soc": 0.8601,
+          "carbonT": 15.8698
+        },
+        {
+          "tMin": 20160,
+          "loadKw": 1631.3,
+          "pvKw": 167.6,
+          "soc": 0.8732000000000001,
+          "carbonT": 15.6605
+        },
+        {
+          "tMin": 21600,
+          "loadKw": 1615.3,
+          "pvKw": 147,
+          "soc": 0.8837999999999999,
+          "carbonT": 15.5069
+        },
+        {
+          "tMin": 23040,
+          "loadKw": 1611.3,
+          "pvKw": 154.5,
+          "soc": 0.8939,
+          "carbonT": 15.4685
+        },
+        {
+          "tMin": 24480,
+          "loadKw": 1548.3,
+          "pvKw": 147.3,
+          "soc": 0.9103,
+          "carbonT": 14.863700000000001
+        },
+        {
+          "tMin": 25920,
+          "loadKw": 1577.2,
+          "pvKw": 144.3,
+          "soc": 0.9212,
+          "carbonT": 15.1411
+        },
+        {
+          "tMin": 27360,
+          "loadKw": 1492.8,
+          "pvKw": 132.5,
+          "soc": 0.9362999999999999,
+          "carbonT": 14.3309
+        },
+        {
+          "tMin": 28800,
+          "loadKw": 1503.2,
+          "pvKw": 136.2,
+          "soc": 0.9455,
+          "carbonT": 14.4307
+        },
+        {
+          "tMin": 30240,
+          "loadKw": 1523.7,
+          "pvKw": 128.5,
+          "soc": 0.95,
+          "carbonT": 14.6275
+        },
+        {
+          "tMin": 31680,
+          "loadKw": 1517.3,
+          "pvKw": 128.2,
+          "soc": 0.95,
+          "carbonT": 14.5661
+        },
+        {
+          "tMin": 33120,
+          "loadKw": 1500.1,
+          "pvKw": 135.3,
+          "soc": 0.95,
+          "carbonT": 14.401
+        },
+        {
+          "tMin": 34560,
+          "loadKw": 1529.2,
+          "pvKw": 122.9,
+          "soc": 0.95,
+          "carbonT": 14.680299999999999
+        },
+        {
+          "tMin": 36000,
+          "loadKw": 1486.9,
+          "pvKw": 130.4,
+          "soc": 0.95,
+          "carbonT": 14.2742
+        },
+        {
+          "tMin": 37440,
+          "loadKw": 1561.6,
+          "pvKw": 135.5,
+          "soc": 0.95,
+          "carbonT": 14.9914
+        },
+        {
+          "tMin": 38880,
+          "loadKw": 1517.4,
+          "pvKw": 132.8,
+          "soc": 0.95,
+          "carbonT": 14.567
+        },
+        {
+          "tMin": 40320,
+          "loadKw": 1576.5,
+          "pvKw": 133.4,
+          "soc": 0.95,
+          "carbonT": 15.1344
+        },
+        {
+          "tMin": 41760,
+          "loadKw": 1572.9,
+          "pvKw": 141.5,
+          "soc": 0.95,
+          "carbonT": 15.0998
+        }
+      ]
+    }
+  ]
+}

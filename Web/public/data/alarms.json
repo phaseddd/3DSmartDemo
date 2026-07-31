@@ -1,0 +1,149 @@
+{
+  "fictional": true,
+  "alarms": [
+    {
+      "id": "ALM-RTN-001",
+      "sourceTwinId": "BLD-OPS-01",
+      "severity": 3,
+      "category": "hvac",
+      "startAt": -3600,
+      "status": "acknowledged",
+      "routine": true,
+      "message": "运营中心机房温湿度轻度偏离（虚构）"
+    },
+    {
+      "id": "ALM-RTN-002",
+      "sourceTwinId": "BLD-HQ-01",
+      "severity": 3,
+      "category": "power",
+      "startAt": -7200,
+      "status": "processing",
+      "routine": true,
+      "message": "总部配电支路负载偏高（虚构）"
+    },
+    {
+      "id": "ALM-RTN-003",
+      "sourceTwinId": "BLD-DC-01",
+      "severity": 2,
+      "category": "env",
+      "startAt": -1800,
+      "status": "new",
+      "routine": true,
+      "message": "数据中心新风滤网压差预警（虚构）"
+    },
+    {
+      "id": "ALM-RTN-004",
+      "sourceTwinId": "BLD-LOG-01",
+      "severity": 3,
+      "category": "access",
+      "startAt": -900,
+      "status": "resolved",
+      "endAt": -100,
+      "routine": true,
+      "message": "物流门禁短时离线已恢复（虚构）"
+    },
+    {
+      "id": "ALM-RTN-005",
+      "sourceTwinId": "BLD-RND-01",
+      "severity": 3,
+      "category": "water",
+      "startAt": -5400,
+      "status": "acknowledged",
+      "routine": true,
+      "message": "研发楼 A 给水压力波动（虚构）"
+    },
+    {
+      "id": "ALM-RTN-006",
+      "sourceTwinId": "BLD-RND-02",
+      "severity": 3,
+      "category": "hvac",
+      "startAt": -4000,
+      "status": "new",
+      "routine": true,
+      "message": "研发楼 B 空调末端故障票（虚构）"
+    },
+    {
+      "id": "ALM-RTN-007",
+      "sourceTwinId": "BLD-LAB-01",
+      "severity": 2,
+      "category": "fire",
+      "startAt": -1200,
+      "status": "acknowledged",
+      "routine": true,
+      "message": "实验中心烟感探头脏污维护（虚构）"
+    },
+    {
+      "id": "ALM-RTN-008",
+      "sourceTwinId": "BLD-SVC-01",
+      "severity": 3,
+      "category": "env",
+      "startAt": -600,
+      "status": "new",
+      "routine": true,
+      "message": "公共服务中心 CO2 短时升高（虚构）"
+    },
+    {
+      "id": "ALM-RTN-009",
+      "sourceTwinId": "BLD-PKG-01",
+      "severity": 3,
+      "category": "charger",
+      "startAt": -3000,
+      "status": "processing",
+      "routine": true,
+      "message": "停车楼充电桩通讯中断（虚构）"
+    },
+    {
+      "id": "ALM-RTN-010",
+      "sourceTwinId": "BLD-EXH-01",
+      "severity": 3,
+      "category": "camera",
+      "startAt": -2400,
+      "status": "resolved",
+      "endAt": -200,
+      "routine": true,
+      "message": "展示中心摄像头离线已恢复（虚构）"
+    },
+    {
+      "id": "ALM-RTN-011",
+      "sourceTwinId": "BLD-ENE-01",
+      "severity": 2,
+      "category": "power",
+      "startAt": -8000,
+      "status": "acknowledged",
+      "routine": true,
+      "message": "能源站变压器油温趋势偏高（虚构）"
+    },
+    {
+      "id": "ALM-RTN-012",
+      "sourceTwinId": "BLD-OPS-01",
+      "severity": 3,
+      "category": "access",
+      "startAt": -150,
+      "status": "new",
+      "routine": true,
+      "message": "运营中心访客通道尾随提醒（虚构）"
+    },
+    {
+      "id": "ALM-ENE-CHILLER-01",
+      "sourceTwinId": "BLD-ENE-01",
+      "severity": 2,
+      "category": "hvac",
+      "startAt": 140,
+      "status": "resolved",
+      "endAt": 340,
+      "routine": false,
+      "message": "综合能源站冷机出水温度偏高"
+    },
+    {
+      "id": "ALM-ENE-SMOKE-01",
+      "sourceTwinId": "BLD-ENE-01",
+      "severity": 2,
+      "category": "fire",
+      "startAt": 160,
+      "status": "resolved",
+      "endAt": 330,
+      "routine": false,
+      "message": "综合能源站烟感告警"
+    }
+  ]
+}

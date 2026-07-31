@@ -1,0 +1,2086 @@
+{
+  "fictional": true,
+  "positionSemantics": "campusLocalMeters",
+  "devices": [
+    {
+      "id": "DEV-CAM-001",
+      "buildingId": "BLD-OPS-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        437.8,
+        200.2,
+        2.5
+      ]
+    },
+    {
+      "id": "DEV-CAM-002",
+      "buildingId": "BLD-HQ-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        605.6,
+        215,
+        6.2
+      ]
+    },
+    {
+      "id": "DEV-CAM-003",
+      "buildingId": "BLD-EXH-01",
+      "floor": 3,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        275.8,
+        147.5,
+        17
+      ]
+    },
+    {
+      "id": "DEV-CAM-004",
+      "buildingId": "BLD-RND-01",
+      "floor": 4,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "warning",
+      "position": [
+        816.2,
+        513.6,
+        15.2
+      ]
+    },
+    {
+      "id": "DEV-CAM-005",
+      "buildingId": "BLD-RND-02",
+      "floor": 5,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "offline",
+      "position": [
+        980.9,
+        530.6,
+        19.5
+      ]
+    },
+    {
+      "id": "DEV-CAM-006",
+      "buildingId": "BLD-LAB-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "alarm",
+      "position": [
+        878.4,
+        395.4,
+        8.5
+      ]
+    },
+    {
+      "id": "DEV-CAM-007",
+      "buildingId": "BLD-DC-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        186.2,
+        565,
+        3.3
+      ]
+    },
+    {
+      "id": "DEV-CAM-008",
+      "buildingId": "BLD-ENE-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        326.3,
+        467.8,
+        12.4
+      ]
+    },
+    {
+      "id": "DEV-CAM-009",
+      "buildingId": "BLD-LOG-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        248.7,
+        719.4,
+        4.7
+      ]
+    },
+    {
+      "id": "DEV-CAM-010",
+      "buildingId": "BLD-SVC-01",
+      "floor": 5,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        841,
+        154.4,
+        21.8
+      ]
+    },
+    {
+      "id": "DEV-CAM-011",
+      "buildingId": "BLD-PKG-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "warning",
+      "position": [
+        1018.1,
+        170.7,
+        2.1
+      ]
+    },
+    {
+      "id": "DEV-CAM-012",
+      "buildingId": "BLD-OPS-01",
+      "floor": 4,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "offline",
+      "position": [
+        428.8,
+        203.7,
+        16
+      ]
+    },
+    {
+      "id": "DEV-CAM-013",
+      "buildingId": "BLD-HQ-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "alarm",
+      "position": [
+        604.4,
+        211.6,
+        2.2
+      ]
+    },
+    {
+      "id": "DEV-CAM-014",
+      "buildingId": "BLD-EXH-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        274,
+        133.1,
+        10.3
+      ]
+    },
+    {
+      "id": "DEV-CAM-015",
+      "buildingId": "BLD-RND-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        797.8,
+        514.3,
+        2.4
+      ]
+    },
+    {
+      "id": "DEV-CAM-016",
+      "buildingId": "BLD-RND-02",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        946.2,
+        525.8,
+        6.6
+      ]
+    },
+    {
+      "id": "DEV-CAM-017",
+      "buildingId": "BLD-LAB-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        881.8,
+        385.9,
+        3
+      ]
+    },
+    {
+      "id": "DEV-CAM-018",
+      "buildingId": "BLD-DC-01",
+      "floor": 3,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "warning",
+      "position": [
+        189.2,
+        572.6,
+        15.3
+      ]
+    },
+    {
+      "id": "DEV-CAM-019",
+      "buildingId": "BLD-ENE-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "offline",
+      "position": [
+        312.3,
+        481,
+        4.4
+      ]
+    },
+    {
+      "id": "DEV-CAM-020",
+      "buildingId": "BLD-LOG-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "alarm",
+      "position": [
+        259.7,
+        683.2,
+        13.2
+      ]
+    },
+    {
+      "id": "DEV-CAM-021",
+      "buildingId": "BLD-SVC-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        838.1,
+        143,
+        2.6
+      ]
+    },
+    {
+      "id": "DEV-CAM-022",
+      "buildingId": "BLD-PKG-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        1004,
+        147.2,
+        5.9
+      ]
+    },
+    {
+      "id": "DEV-CAM-023",
+      "buildingId": "BLD-OPS-01",
+      "floor": 7,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        396.7,
+        200.7,
+        29.5
+      ]
+    },
+    {
+      "id": "DEV-CAM-024",
+      "buildingId": "BLD-HQ-01",
+      "floor": 12,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        555.5,
+        205,
+        46.2
+      ]
+    },
+    {
+      "id": "DEV-CAM-025",
+      "buildingId": "BLD-EXH-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "warning",
+      "position": [
+        264.6,
+        128.4,
+        3.7
+      ]
+    },
+    {
+      "id": "DEV-CAM-026",
+      "buildingId": "BLD-RND-01",
+      "floor": 5,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "offline",
+      "position": [
+        811.3,
+        525.8,
+        19.5
+      ]
+    },
+    {
+      "id": "DEV-CAM-027",
+      "buildingId": "BLD-RND-02",
+      "floor": 6,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "alarm",
+      "position": [
+        945.2,
+        518.1,
+        23.8
+      ]
+    },
+    {
+      "id": "DEV-CAM-028",
+      "buildingId": "BLD-LAB-01",
+      "floor": 4,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        863,
+        365.9,
+        19.5
+      ]
+    },
+    {
+      "id": "DEV-CAM-029",
+      "buildingId": "BLD-DC-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        224.1,
+        584.6,
+        9.3
+      ]
+    },
+    {
+      "id": "DEV-CAM-030",
+      "buildingId": "BLD-ENE-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        318,
+        482.7,
+        12.4
+      ]
+    },
+    {
+      "id": "DEV-CAM-031",
+      "buildingId": "BLD-LOG-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        305.5,
+        715.9,
+        4.7
+      ]
+    },
+    {
+      "id": "DEV-CAM-032",
+      "buildingId": "BLD-SVC-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "warning",
+      "position": [
+        846.9,
+        139.2,
+        7.4
+      ]
+    },
+    {
+      "id": "DEV-CAM-033",
+      "buildingId": "BLD-PKG-01",
+      "floor": 3,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "offline",
+      "position": [
+        1015.4,
+        150.9,
+        9.7
+      ]
+    },
+    {
+      "id": "DEV-CAM-034",
+      "buildingId": "BLD-OPS-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "alarm",
+      "position": [
+        403.2,
+        199.7,
+        7
+      ]
+    },
+    {
+      "id": "DEV-CAM-035",
+      "buildingId": "BLD-HQ-01",
+      "floor": 11,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        595.8,
+        221.8,
+        42.2
+      ]
+    },
+    {
+      "id": "DEV-CAM-036",
+      "buildingId": "BLD-EXH-01",
+      "floor": 3,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        258.6,
+        131.8,
+        17
+      ]
+    },
+    {
+      "id": "DEV-CAM-037",
+      "buildingId": "BLD-RND-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        810.6,
+        512.1,
+        6.6
+      ]
+    },
+    {
+      "id": "DEV-CAM-038",
+      "buildingId": "BLD-RND-02",
+      "floor": 3,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        947.8,
+        520.2,
+        10.9
+      ]
+    },
+    {
+      "id": "DEV-CAM-039",
+      "buildingId": "BLD-LAB-01",
+      "floor": 3,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "warning",
+      "position": [
+        867.7,
+        367,
+        14
+      ]
+    },
+    {
+      "id": "DEV-CAM-040",
+      "buildingId": "BLD-DC-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "offline",
+      "position": [
+        222.1,
+        585,
+        3.3
+      ]
+    },
+    {
+      "id": "DEV-CAM-041",
+      "buildingId": "BLD-ENE-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "alarm",
+      "position": [
+        310.2,
+        491,
+        4.4
+      ]
+    },
+    {
+      "id": "DEV-CAM-042",
+      "buildingId": "BLD-LOG-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        301.3,
+        718.4,
+        13.2
+      ]
+    },
+    {
+      "id": "DEV-CAM-043",
+      "buildingId": "BLD-SVC-01",
+      "floor": 3,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        836,
+        156.6,
+        12.2
+      ]
+    },
+    {
+      "id": "DEV-CAM-044",
+      "buildingId": "BLD-PKG-01",
+      "floor": 4,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        983.4,
+        147.8,
+        13.5
+      ]
+    },
+    {
+      "id": "DEV-CAM-045",
+      "buildingId": "BLD-OPS-01",
+      "floor": 5,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "online",
+      "position": [
+        423.6,
+        199.8,
+        20.5
+      ]
+    },
+    {
+      "id": "DEV-CAM-046",
+      "buildingId": "BLD-HQ-01",
+      "floor": 10,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "warning",
+      "position": [
+        601.2,
+        201.4,
+        38.2
+      ]
+    },
+    {
+      "id": "DEV-CAM-047",
+      "buildingId": "BLD-EXH-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "offline",
+      "position": [
+        260.9,
+        139.2,
+        10.3
+      ]
+    },
+    {
+      "id": "DEV-CAM-048",
+      "buildingId": "BLD-RND-01",
+      "floor": 6,
+      "placement": "indoor",
+      "type": "camera",
+      "status": "alarm",
+      "position": [
+        802.8,
+        515.7,
+        23.8
+      ]
+    },
+    {
+      "id": "DEV-ACS-001",
+      "buildingId": "BLD-RND-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "access",
+      "status": "online",
+      "position": [
+        840.8,
+        512,
+        6.6
+      ]
+    },
+    {
+      "id": "DEV-ACS-002",
+      "buildingId": "BLD-RND-02",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "access",
+      "status": "online",
+      "position": [
+        959.1,
+        521.3,
+        2.4
+      ]
+    },
+    {
+      "id": "DEV-ACS-003",
+      "buildingId": "BLD-LAB-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "access",
+      "status": "online",
+      "position": [
+        856.7,
+        383.6,
+        3
+      ]
+    },
+    {
+      "id": "DEV-ACS-004",
+      "buildingId": "BLD-DC-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "access",
+      "status": "online",
+      "position": [
+        184.7,
+        570.9,
+        3.3
+      ]
+    },
+    {
+      "id": "DEV-ACS-005",
+      "buildingId": "BLD-ENE-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "access",
+      "status": "warning",
+      "position": [
+        323.3,
+        468.7,
+        4.4
+      ]
+    },
+    {
+      "id": "DEV-ACS-006",
+      "buildingId": "BLD-LOG-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "access",
+      "status": "offline",
+      "position": [
+        304.3,
+        692,
+        13.2
+      ]
+    },
+    {
+      "id": "DEV-ACS-007",
+      "buildingId": "BLD-SVC-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "access",
+      "status": "alarm",
+      "position": [
+        850.4,
+        161.6,
+        2.6
+      ]
+    },
+    {
+      "id": "DEV-ACS-008",
+      "buildingId": "BLD-PKG-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "access",
+      "status": "online",
+      "position": [
+        1011.5,
+        150,
+        2.1
+      ]
+    },
+    {
+      "id": "DEV-ACS-009",
+      "buildingId": "BLD-OPS-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "access",
+      "status": "online",
+      "position": [
+        447.2,
+        193.6,
+        2.5
+      ]
+    },
+    {
+      "id": "DEV-ACS-010",
+      "buildingId": "BLD-HQ-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "access",
+      "status": "online",
+      "position": [
+        607.8,
+        212.1,
+        2.2
+      ]
+    },
+    {
+      "id": "DEV-ACS-011",
+      "buildingId": "BLD-EXH-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "access",
+      "status": "online",
+      "position": [
+        294.4,
+        152.6,
+        10.3
+      ]
+    },
+    {
+      "id": "DEV-ACS-012",
+      "buildingId": "BLD-RND-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "access",
+      "status": "warning",
+      "position": [
+        817.9,
+        519.5,
+        2.4
+      ]
+    },
+    {
+      "id": "DEV-ACS-013",
+      "buildingId": "BLD-RND-02",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "access",
+      "status": "offline",
+      "position": [
+        981.1,
+        526.3,
+        2.4
+      ]
+    },
+    {
+      "id": "DEV-ACS-014",
+      "buildingId": "BLD-LAB-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "access",
+      "status": "alarm",
+      "position": [
+        863,
+        393.4,
+        3
+      ]
+    },
+    {
+      "id": "DEV-ACS-015",
+      "buildingId": "BLD-DC-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "access",
+      "status": "online",
+      "position": [
+        214.6,
+        583.9,
+        3.3
+      ]
+    },
+    {
+      "id": "DEV-ACS-016",
+      "buildingId": "BLD-ENE-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "access",
+      "status": "online",
+      "position": [
+        323,
+        476.2,
+        12.4
+      ]
+    },
+    {
+      "id": "DEV-ACS-017",
+      "buildingId": "BLD-LOG-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "access",
+      "status": "online",
+      "position": [
+        282,
+        684,
+        4.7
+      ]
+    },
+    {
+      "id": "DEV-ACS-018",
+      "buildingId": "BLD-SVC-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "access",
+      "status": "online",
+      "position": [
+        846.3,
+        149.4,
+        2.6
+      ]
+    },
+    {
+      "id": "DEV-ACS-019",
+      "buildingId": "BLD-PKG-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "access",
+      "status": "warning",
+      "position": [
+        996.1,
+        154.5,
+        2.1
+      ]
+    },
+    {
+      "id": "DEV-ACS-020",
+      "buildingId": "BLD-OPS-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "access",
+      "status": "offline",
+      "position": [
+        439.1,
+        194.1,
+        2.5
+      ]
+    },
+    {
+      "id": "DEV-ACS-021",
+      "buildingId": "BLD-HQ-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "access",
+      "status": "alarm",
+      "position": [
+        562.7,
+        206.7,
+        6.2
+      ]
+    },
+    {
+      "id": "DEV-ACS-022",
+      "buildingId": "BLD-EXH-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "access",
+      "status": "online",
+      "position": [
+        289.9,
+        126.5,
+        3.7
+      ]
+    },
+    {
+      "id": "DEV-ACS-023",
+      "buildingId": "BLD-RND-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "access",
+      "status": "online",
+      "position": [
+        804.6,
+        519.5,
+        2.4
+      ]
+    },
+    {
+      "id": "DEV-ACS-024",
+      "buildingId": "BLD-RND-02",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "access",
+      "status": "online",
+      "position": [
+        972.3,
+        527.9,
+        2.4
+      ]
+    },
+    {
+      "id": "DEV-ACS-025",
+      "buildingId": "BLD-LAB-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "access",
+      "status": "online",
+      "position": [
+        859.3,
+        380.6,
+        3
+      ]
+    },
+    {
+      "id": "DEV-ACS-026",
+      "buildingId": "BLD-DC-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "access",
+      "status": "warning",
+      "position": [
+        215.4,
+        571.2,
+        9.3
+      ]
+    },
+    {
+      "id": "DEV-ACS-027",
+      "buildingId": "BLD-ENE-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "access",
+      "status": "offline",
+      "position": [
+        332.2,
+        479.6,
+        4.4
+      ]
+    },
+    {
+      "id": "DEV-ACS-028",
+      "buildingId": "BLD-LOG-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "access",
+      "status": "alarm",
+      "position": [
+        314.1,
+        700.5,
+        4.7
+      ]
+    },
+    {
+      "id": "DEV-HVAC-001",
+      "buildingId": "BLD-ENE-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "hvac",
+      "status": "online",
+      "position": [
+        336.7,
+        486.7,
+        4.4
+      ]
+    },
+    {
+      "id": "DEV-HVAC-002",
+      "buildingId": "BLD-EXH-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "hvac",
+      "status": "online",
+      "position": [
+        281.8,
+        154,
+        10.3
+      ]
+    },
+    {
+      "id": "DEV-HVAC-003",
+      "buildingId": "BLD-RND-01",
+      "floor": 7,
+      "placement": "indoor",
+      "type": "hvac",
+      "status": "online",
+      "position": [
+        832.2,
+        519.2,
+        28.1
+      ]
+    },
+    {
+      "id": "DEV-HVAC-004",
+      "buildingId": "BLD-RND-02",
+      "floor": 6,
+      "placement": "indoor",
+      "type": "hvac",
+      "status": "online",
+      "position": [
+        969.3,
+        513,
+        23.8
+      ]
+    },
+    {
+      "id": "DEV-HVAC-005",
+      "buildingId": "BLD-LAB-01",
+      "floor": 4,
+      "placement": "indoor",
+      "type": "hvac",
+      "status": "warning",
+      "position": [
+        866.2,
+        387.4,
+        19.5
+      ]
+    },
+    {
+      "id": "DEV-HVAC-006",
+      "buildingId": "BLD-DC-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "hvac",
+      "status": "offline",
+      "position": [
+        176.6,
+        563.9,
+        9.3
+      ]
+    },
+    {
+      "id": "DEV-HVAC-007",
+      "buildingId": "BLD-ENE-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "hvac",
+      "status": "alarm",
+      "position": [
+        335.3,
+        467.1,
+        12.4
+      ]
+    },
+    {
+      "id": "DEV-HVAC-008",
+      "buildingId": "BLD-LOG-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "hvac",
+      "status": "online",
+      "position": [
+        316.5,
+        699.1,
+        4.7
+      ]
+    },
+    {
+      "id": "DEV-HVAC-009",
+      "buildingId": "BLD-SVC-01",
+      "floor": 5,
+      "placement": "indoor",
+      "type": "hvac",
+      "status": "online",
+      "position": [
+        867.2,
+        151.3,
+        21.8
+      ]
+    },
+    {
+      "id": "DEV-HVAC-010",
+      "buildingId": "BLD-PKG-01",
+      "floor": 4,
+      "placement": "indoor",
+      "type": "hvac",
+      "status": "online",
+      "position": [
+        986.2,
+        154.7,
+        13.5
+      ]
+    },
+    {
+      "id": "DEV-HVAC-011",
+      "buildingId": "BLD-OPS-01",
+      "floor": 8,
+      "placement": "indoor",
+      "type": "hvac",
+      "status": "online",
+      "position": [
+        394.2,
+        188.5,
+        34
+      ]
+    },
+    {
+      "id": "DEV-HVAC-012",
+      "buildingId": "BLD-HQ-01",
+      "floor": 11,
+      "placement": "indoor",
+      "type": "hvac",
+      "status": "warning",
+      "position": [
+        578.9,
+        218,
+        42.2
+      ]
+    },
+    {
+      "id": "DEV-HVAC-013",
+      "buildingId": "BLD-EXH-01",
+      "floor": 3,
+      "placement": "indoor",
+      "type": "hvac",
+      "status": "offline",
+      "position": [
+        301,
+        125.4,
+        17
+      ]
+    },
+    {
+      "id": "DEV-HVAC-014",
+      "buildingId": "BLD-RND-01",
+      "floor": 6,
+      "placement": "indoor",
+      "type": "hvac",
+      "status": "alarm",
+      "position": [
+        838.6,
+        513.7,
+        23.8
+      ]
+    },
+    {
+      "id": "DEV-PWR-001",
+      "buildingId": "BLD-EXH-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "power",
+      "status": "online",
+      "position": [
+        287.8,
+        136.9,
+        3.7
+      ]
+    },
+    {
+      "id": "DEV-PWR-002",
+      "buildingId": "BLD-RND-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "power",
+      "status": "online",
+      "position": [
+        839.3,
+        528.2,
+        6.6
+      ]
+    },
+    {
+      "id": "DEV-PWR-003",
+      "buildingId": "BLD-RND-02",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "power",
+      "status": "online",
+      "position": [
+        948.3,
+        518.1,
+        2.4
+      ]
+    },
+    {
+      "id": "DEV-PWR-004",
+      "buildingId": "BLD-LAB-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "power",
+      "status": "online",
+      "position": [
+        898.3,
+        394.4,
+        8.5
+      ]
+    },
+    {
+      "id": "DEV-PWR-005",
+      "buildingId": "BLD-DC-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "power",
+      "status": "warning",
+      "position": [
+        196.8,
+        575.3,
+        3.3
+      ]
+    },
+    {
+      "id": "DEV-PWR-006",
+      "buildingId": "BLD-ENE-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "power",
+      "status": "offline",
+      "position": [
+        316,
+        473.5,
+        12.4
+      ]
+    },
+    {
+      "id": "DEV-PWR-007",
+      "buildingId": "BLD-LOG-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "power",
+      "status": "alarm",
+      "position": [
+        256.9,
+        715.5,
+        4.7
+      ]
+    },
+    {
+      "id": "DEV-PWR-008",
+      "buildingId": "BLD-SVC-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "power",
+      "status": "online",
+      "position": [
+        871.2,
+        139.9,
+        7.4
+      ]
+    },
+    {
+      "id": "DEV-PWR-009",
+      "buildingId": "BLD-PKG-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "power",
+      "status": "online",
+      "position": [
+        1006.3,
+        146.2,
+        2.1
+      ]
+    },
+    {
+      "id": "DEV-PWR-010",
+      "buildingId": "BLD-OPS-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "power",
+      "status": "online",
+      "position": [
+        442,
+        204.3,
+        7
+      ]
+    },
+    {
+      "id": "DEV-FIRE-001",
+      "buildingId": "BLD-ENE-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "fire",
+      "status": "online",
+      "position": [
+        336.7,
+        486.7,
+        4.4
+      ]
+    },
+    {
+      "id": "DEV-FIRE-002",
+      "buildingId": "BLD-LAB-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "fire",
+      "status": "warning",
+      "position": [
+        892.8,
+        389.2,
+        8.5
+      ]
+    },
+    {
+      "id": "DEV-FIRE-003",
+      "buildingId": "BLD-DC-01",
+      "floor": 3,
+      "placement": "indoor",
+      "type": "fire",
+      "status": "offline",
+      "position": [
+        182,
+        579.4,
+        15.3
+      ]
+    },
+    {
+      "id": "DEV-FIRE-004",
+      "buildingId": "BLD-ENE-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "fire",
+      "status": "alarm",
+      "position": [
+        339.1,
+        491.4,
+        12.4
+      ]
+    },
+    {
+      "id": "DEV-FIRE-005",
+      "buildingId": "BLD-LOG-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "fire",
+      "status": "online",
+      "position": [
+        277.4,
+        681.7,
+        4.7
+      ]
+    },
+    {
+      "id": "DEV-FIRE-006",
+      "buildingId": "BLD-SVC-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "fire",
+      "status": "online",
+      "position": [
+        850.5,
+        150.6,
+        2.6
+      ]
+    },
+    {
+      "id": "DEV-FIRE-007",
+      "buildingId": "BLD-PKG-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "fire",
+      "status": "online",
+      "position": [
+        1012.6,
+        163.7,
+        5.9
+      ]
+    },
+    {
+      "id": "DEV-FIRE-008",
+      "buildingId": "BLD-OPS-01",
+      "floor": 8,
+      "placement": "indoor",
+      "type": "fire",
+      "status": "online",
+      "position": [
+        404.5,
+        188.6,
+        34
+      ]
+    },
+    {
+      "id": "DEV-FIRE-009",
+      "buildingId": "BLD-HQ-01",
+      "floor": 9,
+      "placement": "indoor",
+      "type": "fire",
+      "status": "warning",
+      "position": [
+        557.6,
+        217,
+        34.2
+      ]
+    },
+    {
+      "id": "DEV-FIRE-010",
+      "buildingId": "BLD-EXH-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "fire",
+      "status": "offline",
+      "position": [
+        287.7,
+        137.3,
+        3.7
+      ]
+    },
+    {
+      "id": "DEV-FIRE-011",
+      "buildingId": "BLD-RND-01",
+      "floor": 4,
+      "placement": "indoor",
+      "type": "fire",
+      "status": "alarm",
+      "position": [
+        824.8,
+        525,
+        15.2
+      ]
+    },
+    {
+      "id": "DEV-FIRE-012",
+      "buildingId": "BLD-RND-02",
+      "floor": 5,
+      "placement": "indoor",
+      "type": "fire",
+      "status": "online",
+      "position": [
+        971.1,
+        529.4,
+        19.5
+      ]
+    },
+    {
+      "id": "DEV-FIRE-013",
+      "buildingId": "BLD-LAB-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "fire",
+      "status": "online",
+      "position": [
+        907.6,
+        371.2,
+        3
+      ]
+    },
+    {
+      "id": "DEV-FIRE-014",
+      "buildingId": "BLD-DC-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "fire",
+      "status": "online",
+      "position": [
+        199.9,
+        570,
+        9.3
+      ]
+    },
+    {
+      "id": "DEV-FIRE-015",
+      "buildingId": "BLD-ENE-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "fire",
+      "status": "online",
+      "position": [
+        330.6,
+        484.3,
+        4.4
+      ]
+    },
+    {
+      "id": "DEV-FIRE-016",
+      "buildingId": "BLD-LOG-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "fire",
+      "status": "warning",
+      "position": [
+        287.9,
+        694.2,
+        13.2
+      ]
+    },
+    {
+      "id": "DEV-FIRE-017",
+      "buildingId": "BLD-SVC-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "fire",
+      "status": "offline",
+      "position": [
+        854.7,
+        140.9,
+        7.4
+      ]
+    },
+    {
+      "id": "DEV-FIRE-018",
+      "buildingId": "BLD-PKG-01",
+      "floor": 3,
+      "placement": "indoor",
+      "type": "fire",
+      "status": "alarm",
+      "position": [
+        1017.9,
+        156.1,
+        9.7
+      ]
+    },
+    {
+      "id": "DEV-FIRE-019",
+      "buildingId": "BLD-OPS-01",
+      "floor": 3,
+      "placement": "indoor",
+      "type": "fire",
+      "status": "online",
+      "position": [
+        416.3,
+        205.9,
+        11.5
+      ]
+    },
+    {
+      "id": "DEV-FIRE-020",
+      "buildingId": "BLD-HQ-01",
+      "floor": 8,
+      "placement": "indoor",
+      "type": "fire",
+      "status": "online",
+      "position": [
+        583.6,
+        200.8,
+        30.2
+      ]
+    },
+    {
+      "id": "DEV-ENV-001",
+      "buildingId": "BLD-LAB-01",
+      "floor": 0,
+      "placement": "outdoor",
+      "type": "env",
+      "status": "online",
+      "position": [
+        878.7,
+        346.6,
+        1.2
+      ]
+    },
+    {
+      "id": "DEV-ENV-002",
+      "buildingId": "BLD-DC-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "env",
+      "status": "online",
+      "position": [
+        213.9,
+        572.8,
+        9.3
+      ]
+    },
+    {
+      "id": "DEV-ENV-003",
+      "buildingId": "BLD-ENE-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "env",
+      "status": "warning",
+      "position": [
+        338.7,
+        468,
+        4.4
+      ]
+    },
+    {
+      "id": "DEV-ENV-004",
+      "buildingId": "BLD-LOG-01",
+      "floor": 0,
+      "placement": "outdoor",
+      "type": "env",
+      "status": "offline",
+      "position": [
+        352,
+        700.6,
+        1.2
+      ]
+    },
+    {
+      "id": "DEV-ENV-005",
+      "buildingId": "BLD-SVC-01",
+      "floor": 5,
+      "placement": "indoor",
+      "type": "env",
+      "status": "alarm",
+      "position": [
+        857.2,
+        150.9,
+        21.8
+      ]
+    },
+    {
+      "id": "DEV-ENV-006",
+      "buildingId": "BLD-PKG-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "env",
+      "status": "online",
+      "position": [
+        1018.7,
+        149.5,
+        2.1
+      ]
+    },
+    {
+      "id": "DEV-ENV-007",
+      "buildingId": "BLD-OPS-01",
+      "floor": 0,
+      "placement": "outdoor",
+      "type": "env",
+      "status": "online",
+      "position": [
+        365.6,
+        200.1,
+        1.2
+      ]
+    },
+    {
+      "id": "DEV-ENV-008",
+      "buildingId": "BLD-HQ-01",
+      "floor": 8,
+      "placement": "indoor",
+      "type": "env",
+      "status": "online",
+      "position": [
+        576.9,
+        204.1,
+        30.2
+      ]
+    },
+    {
+      "id": "DEV-ENV-009",
+      "buildingId": "BLD-EXH-01",
+      "floor": 3,
+      "placement": "indoor",
+      "type": "env",
+      "status": "online",
+      "position": [
+        274.2,
+        133.9,
+        17
+      ]
+    },
+    {
+      "id": "DEV-ENV-010",
+      "buildingId": "BLD-RND-01",
+      "floor": 0,
+      "placement": "outdoor",
+      "type": "env",
+      "status": "warning",
+      "position": [
+        820.4,
+        546.9,
+        1.2
+      ]
+    },
+    {
+      "id": "DEV-ENV-011",
+      "buildingId": "BLD-RND-02",
+      "floor": 4,
+      "placement": "indoor",
+      "type": "env",
+      "status": "offline",
+      "position": [
+        939.7,
+        514.9,
+        15.2
+      ]
+    },
+    {
+      "id": "DEV-ENV-012",
+      "buildingId": "BLD-LAB-01",
+      "floor": 4,
+      "placement": "indoor",
+      "type": "env",
+      "status": "alarm",
+      "position": [
+        900.3,
+        366.2,
+        19.5
+      ]
+    },
+    {
+      "id": "DEV-ENV-013",
+      "buildingId": "BLD-DC-01",
+      "floor": 0,
+      "placement": "outdoor",
+      "type": "env",
+      "status": "online",
+      "position": [
+        201.1,
+        544.9,
+        1.2
+      ]
+    },
+    {
+      "id": "DEV-ENV-014",
+      "buildingId": "BLD-ENE-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "env",
+      "status": "online",
+      "position": [
+        337.6,
+        473.6,
+        12.4
+      ]
+    },
+    {
+      "id": "DEV-ENV-015",
+      "buildingId": "BLD-LOG-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "env",
+      "status": "online",
+      "position": [
+        248.2,
+        713.3,
+        4.7
+      ]
+    },
+    {
+      "id": "DEV-ENV-016",
+      "buildingId": "BLD-SVC-01",
+      "floor": 0,
+      "placement": "outdoor",
+      "type": "env",
+      "status": "online",
+      "position": [
+        893.4,
+        149.5,
+        1.2
+      ]
+    },
+    {
+      "id": "DEV-ENV-017",
+      "buildingId": "BLD-PKG-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "env",
+      "status": "warning",
+      "position": [
+        998.9,
+        167.2,
+        5.9
+      ]
+    },
+    {
+      "id": "DEV-ENV-018",
+      "buildingId": "BLD-OPS-01",
+      "floor": 2,
+      "placement": "indoor",
+      "type": "env",
+      "status": "offline",
+      "position": [
+        433.4,
+        195.6,
+        7
+      ]
+    },
+    {
+      "id": "DEV-CHG-001",
+      "buildingId": "BLD-PKG-01",
+      "floor": 0,
+      "placement": "outdoor",
+      "type": "charger",
+      "status": "alarm",
+      "position": [
+        970,
+        114,
+        1.2
+      ]
+    },
+    {
+      "id": "DEV-CHG-002",
+      "buildingId": "BLD-PKG-01",
+      "floor": 0,
+      "placement": "outdoor",
+      "type": "charger",
+      "status": "online",
+      "position": [
+        988,
+        114,
+        1.2
+      ]
+    },
+    {
+      "id": "DEV-CHG-003",
+      "buildingId": "BLD-PKG-01",
+      "floor": 0,
+      "placement": "outdoor",
+      "type": "charger",
+      "status": "online",
+      "position": [
+        1006,
+        114,
+        1.2
+      ]
+    },
+    {
+      "id": "DEV-CHG-004",
+      "buildingId": "BLD-PKG-01",
+      "floor": 0,
+      "placement": "outdoor",
+      "type": "charger",
+      "status": "online",
+      "position": [
+        1024,
+        114,
+        1.2
+      ]
+    },
+    {
+      "id": "DEV-CHG-005",
+      "buildingId": "BLD-PKG-01",
+      "floor": 0,
+      "placement": "outdoor",
+      "type": "charger",
+      "status": "online",
+      "position": [
+        970,
+        120,
+        1.2
+      ]
+    },
+    {
+      "id": "DEV-CHG-006",
+      "buildingId": "BLD-PKG-01",
+      "floor": 0,
+      "placement": "outdoor",
+      "type": "charger",
+      "status": "warning",
+      "position": [
+        988,
+        120,
+        1.2
+      ]
+    },
+    {
+      "id": "DEV-CHG-007",
+      "buildingId": "BLD-PKG-01",
+      "floor": 0,
+      "placement": "outdoor",
+      "type": "charger",
+      "status": "offline",
+      "position": [
+        1006,
+        120,
+        1.2
+      ]
+    },
+    {
+      "id": "DEV-CHG-008",
+      "buildingId": "BLD-PKG-01",
+      "floor": 0,
+      "placement": "outdoor",
+      "type": "charger",
+      "status": "alarm",
+      "position": [
+        1024,
+        120,
+        1.2
+      ]
+    },
+    {
+      "id": "DEV-CHG-009",
+      "buildingId": "BLD-PKG-01",
+      "floor": 0,
+      "placement": "outdoor",
+      "type": "charger",
+      "status": "online",
+      "position": [
+        970,
+        126,
+        1.2
+      ]
+    },
+    {
+      "id": "DEV-CHG-010",
+      "buildingId": "BLD-PKG-01",
+      "floor": 0,
+      "placement": "outdoor",
+      "type": "charger",
+      "status": "online",
+      "position": [
+        988,
+        126,
+        1.2
+      ]
+    },
+    {
+      "id": "DEV-CHG-011",
+      "buildingId": "BLD-PKG-01",
+      "floor": 0,
+      "placement": "outdoor",
+      "type": "charger",
+      "status": "online",
+      "position": [
+        1006,
+        126,
+        1.2
+      ]
+    },
+    {
+      "id": "DEV-CHG-012",
+      "buildingId": "BLD-PKG-01",
+      "floor": 0,
+      "placement": "outdoor",
+      "type": "charger",
+      "status": "online",
+      "position": [
+        1024,
+        126,
+        1.2
+      ]
+    },
+    {
+      "id": "DEV-WTR-001",
+      "buildingId": "BLD-DC-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "water",
+      "status": "warning",
+      "position": [
+        209.7,
+        594.2,
+        3.3
+      ]
+    },
+    {
+      "id": "DEV-WTR-002",
+      "buildingId": "BLD-ENE-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "water",
+      "status": "offline",
+      "position": [
+        332.1,
+        489.8,
+        4.4
+      ]
+    },
+    {
+      "id": "DEV-WTR-003",
+      "buildingId": "BLD-LOG-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "water",
+      "status": "alarm",
+      "position": [
+        305.6,
+        706.2,
+        4.7
+      ]
+    },
+    {
+      "id": "DEV-WTR-004",
+      "buildingId": "BLD-SVC-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "water",
+      "status": "online",
+      "position": [
+        850.4,
+        162.5,
+        2.6
+      ]
+    },
+    {
+      "id": "DEV-WTR-005",
+      "buildingId": "BLD-PKG-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "water",
+      "status": "online",
+      "position": [
+        1014.5,
+        146.3,
+        2.1
+      ]
+    },
+    {
+      "id": "DEV-WTR-006",
+      "buildingId": "BLD-OPS-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "water",
+      "status": "online",
+      "position": [
+        399.4,
+        192.1,
+        2.5
+      ]
+    },
+    {
+      "id": "DEV-WTR-007",
+      "buildingId": "BLD-HQ-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "water",
+      "status": "online",
+      "position": [
+        577.9,
+        219.7,
+        2.2
+      ]
+    },
+    {
+      "id": "DEV-WTR-008",
+      "buildingId": "BLD-EXH-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "water",
+      "status": "warning",
+      "position": [
+        265.3,
+        136.6,
+        3.7
+      ]
+    },
+    {
+      "id": "DEV-WTR-009",
+      "buildingId": "BLD-RND-01",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "water",
+      "status": "offline",
+      "position": [
+        806.9,
+        527,
+        2.4
+      ]
+    },
+    {
+      "id": "DEV-WTR-010",
+      "buildingId": "BLD-RND-02",
+      "floor": 1,
+      "placement": "indoor",
+      "type": "water",
+      "status": "alarm",
+      "position": [
+        972.2,
+        529.5,
+        2.4
+      ]
+    }
+  ]
+}

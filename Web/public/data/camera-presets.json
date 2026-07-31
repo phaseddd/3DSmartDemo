@@ -1,0 +1,94 @@
+{
+  "fictional": true,
+  "aspect": 1.7777777778,
+  "presets": [
+    {
+      "id": "CAM_OVERVIEW",
+      "name": "园区全景",
+      "position": [600, -580, 780],
+      "lookAt": [600, 380, 15],
+      "fov": 58,
+      "near": 1,
+      "far": 6000,
+      "minDistance": 150,
+      "maxDistance": 2500
+    },
+    {
+      "id": "CAM_MAIN_GATE",
+      "name": "主入口",
+      "position": [380, -220, 115],
+      "lookAt": [400, 175, 16],
+      "fov": 52,
+      "near": 0.5,
+      "far": 3500,
+      "minDistance": 40,
+      "maxDistance": 1100
+    },
+    {
+      "id": "CAM_RESEARCH",
+      "name": "研发区",
+      "position": [890, 180, 155],
+      "lookAt": [890, 470, 16],
+      "fov": 48,
+      "near": 0.5,
+      "far": 3500,
+      "minDistance": 40,
+      "maxDistance": 1000
+    },
+    {
+      "id": "CAM_ENERGY",
+      "name": "能源站",
+      "position": [300, 280, 100],
+      "lookAt": [280, 530, 12],
+      "fov": 46,
+      "near": 0.5,
+      "far": 3500,
+      "minDistance": 30,
+      "maxDistance": 800
+    },
+    {
+      "id": "CAM_LOGISTICS",
+      "name": "物流区",
+      "position": [280, 500, 110],
+      "lookAt": [280, 700, 10],
+      "fov": 46,
+      "near": 0.5,
+      "far": 3500,
+      "minDistance": 40,
+      "maxDistance": 900
+    },
+    {
+      "id": "CAM_ECOLOGY",
+      "name": "生态区",
+      "position": [575, 180, 160],
+      "lookAt": [575, 415, 8],
+      "fov": 52,
+      "near": 0.5,
+      "far": 3500,
+      "minDistance": 30,
+      "maxDistance": 800
+    },
+    {
+      "id": "CAM_PUBLIC",
+      "name": "公共服务区",
+      "position": [920, -50, 95],
+      "lookAt": [920, 155, 14],
+      "fov": 48,
+      "near": 0.5,
+      "far": 3500,
+      "minDistance": 30,
+      "maxDistance": 900
+    },
+    {
+      "id": "CAM_TOP",
+      "name": "俯视平面",
+      "position": [600, 400, 1100],
+      "lookAt": [600, 400, 0],
+      "fov": 48,
+      "near": 1,
+      "far": 5000,
+      "minDistance": 200,
+      "maxDistance": 2500
+    }
+  ]
+}

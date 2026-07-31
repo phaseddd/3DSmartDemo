@@ -1,0 +1,266 @@
+{
+  "id": "CMP-HORIZON-01",
+  "name": "华辰智造智慧园区",
+  "nameEn": "Horizon Smart Industry Campus",
+  "bounds": {
+    "widthM": 1200,
+    "depthM": 800,
+    "min": [0, 0, 0],
+    "max": [1200, 800, 80]
+  },
+  "origin": [0, 0, 0],
+  "northDirection": 0,
+  "zoneSemantics": "exclusive_admin",
+  "unzonedLandSemantics": "public_row_and_landscape",
+  "unzonedLandNotes": "约 39% 未落入五区 AABB 的面积冻结为公共道路权（ROW）、主环外缓冲、礼仪轴线与景观用地，不是未分配可建模留白。P3 仅在此语义下布置道路/绿化，不得新建业务分区。",
+  "zones": [
+    {
+      "id": "ZON-A",
+      "name": "行政展示区",
+      "bounds": {
+        "min": [150, 40, 0],
+        "max": [700, 310, 60]
+      }
+    },
+    {
+      "id": "ZON-B",
+      "name": "研发创新区",
+      "bounds": {
+        "min": [700, 310, 0],
+        "max": [1150, 620, 50]
+      }
+    },
+    {
+      "id": "ZON-C",
+      "name": "生产保障区",
+      "bounds": {
+        "min": [80, 400, 0],
+        "max": [450, 760, 40]
+      }
+    },
+    {
+      "id": "ZON-D",
+      "name": "公共服务区",
+      "bounds": {
+        "min": [720, 40, 0],
+        "max": [1150, 300, 40]
+      }
+    },
+    {
+      "id": "ZON-E",
+      "name": "生态缓冲区",
+      "bounds": {
+        "min": [450, 310, 0],
+        "max": [700, 520, 30]
+      }
+    }
+  ],
+  "gates": [
+    {
+      "id": "GAT-MAIN-01",
+      "kind": "main",
+      "name": "主入口",
+      "position": [500, 20, 0],
+      "connectedRouteId": "RTE-TOUR"
+    },
+    {
+      "id": "GAT-LOG-01",
+      "kind": "logistics",
+      "name": "物流入口",
+      "position": [80, 700, 0],
+      "connectedRouteId": "RTE-LOGISTICS"
+    },
+    {
+      "id": "GAT-EMG-01",
+      "kind": "emergency",
+      "name": "应急出口东",
+      "position": [1180, 400, 0],
+      "connectedRouteId": "RTE-EMG-EAST"
+    },
+    {
+      "id": "GAT-EMG-02",
+      "kind": "emergency",
+      "name": "应急出口西",
+      "position": [20, 400, 0],
+      "connectedRouteId": "RTE-EMG-WEST"
+    }
+  ],
+  "siteFeatures": [
+    {
+      "id": "SIT-PLAZA-01",
+      "kind": "plaza",
+      "name": "礼仪广场",
+      "bounds": {
+        "min": [460, 110, 0],
+        "max": [560, 160, 2]
+      },
+      "meta": {
+        "pavedDriveable": true,
+        "note": "礼仪轴线铺装，允许主环/巡游/巡逻/疏散压边穿越"
+      }
+    },
+    {
+      "id": "SIT-COURT-01",
+      "kind": "sunken_court",
+      "name": "研发下沉庭院",
+      "bounds": {
+        "min": [860, 440, -2],
+        "max": [940, 500, 0]
+      }
+    },
+    {
+      "id": "SIT-BRIDGE-01",
+      "kind": "bridge",
+      "name": "研发连桥北",
+      "position": [890, 530, 12],
+      "bounds": {
+        "min": [860, 520, 10],
+        "max": [920, 540, 14]
+      },
+      "meta": { "spanM": 40, "connects": "BLD-RND-01|BLD-RND-02" }
+    },
+    {
+      "id": "SIT-BRIDGE-02",
+      "kind": "bridge",
+      "name": "行政—生态连桥",
+      "position": [600, 300, 8],
+      "bounds": {
+        "min": [580, 280, 6],
+        "max": [620, 320, 10]
+      },
+      "meta": {
+        "spanM": 36,
+        "connects": "ZON-A|ZON-E",
+        "endpointA": "590,285,6",
+        "endpointB": "610,315,6",
+        "crosses": "main_axis_gap",
+        "note": "南端落行政展示区北缘，北端落生态缓冲南缘；跨越轴线空地"
+      }
+    },
+    {
+      "id": "SIT-DOCK-LOG-01",
+      "kind": "loading_dock",
+      "name": "仓储装卸月台",
+      "bounds": {
+        "min": [250, 648, 0],
+        "max": [310, 658, 0]
+      },
+      "meta": {
+        "servesBuilding": "BLD-LOG-01",
+        "dockFace": "south",
+        "routeEnd": "RTE-LOGISTICS",
+        "note": "物流路线终点落在月台，不进入仓储 footprint"
+      }
+    },
+    {
+      "id": "SIT-WATER-01",
+      "kind": "water",
+      "name": "调蓄水景",
+      "bounds": {
+        "min": [540, 380, 0],
+        "max": [620, 440, 1]
+      }
+    },
+    {
+      "id": "SIT-BOARDWALK-01",
+      "kind": "bridge",
+      "name": "水景观景栈道",
+      "position": [560, 390, 1],
+      "bounds": {
+        "min": [548, 385, 0.5],
+        "max": [575, 410, 1.5]
+      },
+      "meta": {
+        "over": "SIT-WATER-01",
+        "note": "西岸观景栈道；RTE-SLOW 绕行水面西侧，不承担慢行穿越"
+      }
+    },
+    {
+      "id": "SIT-PARK-01",
+      "kind": "surface_parking",
+      "name": "主入口地面停车区",
+      "bounds": {
+        "min": [360, 22, 0],
+        "max": [450, 48, 0]
+      },
+      "meta": {
+        "note": "主环路 y=60、半宽6m 占用约 y∈[54,66]；停车区 maxY=48 与主路净距≥6m"
+      }
+    },
+    {
+      "id": "SIT-PARK-02",
+      "kind": "surface_parking",
+      "name": "物流地面停车区",
+      "bounds": {
+        "min": [360, 680, 0],
+        "max": [460, 740, 0]
+      }
+    },
+    {
+      "id": "SIT-CHARGE-01",
+      "kind": "charging",
+      "name": "集中充电车位组",
+      "bounds": {
+        "min": [960, 110, 0],
+        "max": [1040, 132, 0]
+      },
+      "meta": {
+        "stalls": 24,
+        "chargerDeviceCount": 12,
+        "gunsPerCharger": 2,
+        "policy": "all_chargers_in_this_site",
+        "note": "消防环 y=100 半宽4m→y∈[96,104]；停车楼 footprint minY≈137；充电区 maxY=132 夹在两者之间"
+      }
+    },
+    {
+      "id": "SIT-PV-01",
+      "kind": "pv_canopy",
+      "name": "光伏车棚 A",
+      "bounds": {
+        "min": [960, 190, 0],
+        "max": [1040, 230, 6]
+      }
+    },
+    {
+      "id": "SIT-PV-02",
+      "kind": "pv_canopy",
+      "name": "光伏车棚 B",
+      "bounds": {
+        "min": [300, 22, 0],
+        "max": [355, 48, 6]
+      },
+      "meta": {
+        "clearanceM": 4.5,
+        "note": "与主环路 y=60 净距≥6m；不与消防环相交"
+      }
+    }
+  ],
+  "siteCompatibility": [
+    {
+      "a": "SIT-BOARDWALK-01",
+      "b": "SIT-WATER-01",
+      "relation": "over",
+      "reason": "观景栈道覆盖水景西岸；RTE-SLOW 绕行水面西侧，中心线不入水"
+    },
+    {
+      "a": "RTE-LOGISTICS",
+      "b": "SIT-DOCK-LOG-01",
+      "relation": "contains",
+      "reason": "物流路线终点落在仓储南侧装卸月台"
+    },
+    {
+      "a": "RTE-VISITOR-PARK",
+      "b": "SIT-PARK-01",
+      "relation": "contains",
+      "reason": "访客车路线终点进入主入口访客停车区"
+    },
+    {
+      "a": "RTE-PEDESTRIAN-MAIN",
+      "b": "SIT-PLAZA-01",
+      "relation": "crosses",
+      "reason": "主入口人行道穿越礼仪广场铺装"
+    }
+  ],
+  "scaleNotes": "1 unit = 1 meter; campus local meters; origin SW [0,0,0]; +X east +Y north +Z up. Zones exclusive_admin. Unzoned residual = public ROW/landscape (unzonedLandSemantics). Building.center=baseCenter z=0. areaSemantics=footprint. Fire apparatus uses east corridor RTE-FIRE-INGRESS; people evacuate west corridor RTE-EVAC-ENE — physically separated. All chargers in SIT-CHARGE-01. Fictional only.",
+  "fictional": true
+}
