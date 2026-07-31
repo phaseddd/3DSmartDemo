@@ -1,20 +1,20 @@
 # 当前独立审查
 
 ```yaml
-review_status: CLEAN
+review_status: NOT_RUN
 review_target_commit: none
-reviewer: grok
-scope: STRUCTURE-V0 governance and public boundary, before P2 re-baseline
-user_gate: PASS
+reviewer: none
+scope: complete P2 product and design review on the new Git baseline
+user_gate: NOT_READY
 ```
 
 本文件只记录当前一次审查的结果，不保存原始命令输出、事件 JSONL、重复截图或按日期增长的证据目录。历史 P0/P1/P2 run 已进入工作区外 pre-Git 归档。
 
 ## 当前结论
 
-STRUCTURE-V0 已由独立 Grok 只读执行路径审查为 `CLEAN`。活跃 tree、控制文档、Grok adapters、公开边界和第三方 decoder 来源均已复核；本机验证同时通过 test、typecheck、lint、production build 和 P2 validator。审查发生在 Git 初始化前，因此 `review_target_commit` 仍为 `none`，首次 commit 按 `WORKFLOW.md` 的 bootstrap 规则建立。
+STRUCTURE-V0 的 `CLEAN` 结论和公开边界审计已保留在 Git bootstrap 历史中。当前 P2 尚未在新基线上运行独立审查，因此没有 P2 verdict，也没有翻转 `GATE-P2`。
 
-本结论只允许进入 Git 与公开仓库基线，不表示 `GATE-P2` 通过。P2 产品审查必须在迁移完成后绑定一个不可变 commit，并覆盖数据、路线几何、相机 frustum、布局图、生成器、测试和设计成果。
+下一次审查必须由与实现路径不同的 reviewer 绑定当前不可变 commit，覆盖数据、路线几何、相机 frustum、布局图、生成器、测试和实际设计成果；工具或证据缺失只能返回 `INCONCLUSIVE`。
 
 ## 迁移前已知事实
 

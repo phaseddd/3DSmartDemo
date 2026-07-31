@@ -3,16 +3,16 @@
 本文件只保留一屏动态状态和权威文档索引。历史运行日志、截图、原始 JSONL 和旧 SHA baseline 位于工作区外的 pre-Git 归档，不再成为当前动作的输入。
 
 ```yaml
-active_phase: GOVERNANCE_MIGRATION
-active_gate: STRUCTURE-V0
-baseline_commit: none
-working_branch: none
-implementer: codex
-reviewer: grok
+active_phase: P2
+active_gate: GATE-P2
+baseline_commit: e9e7a402a955f57c3ae321d7e30ba73b538ac468
+working_branch: main
+implementer: none
+reviewer: none
 review_target_commit: none
-review_status: CLEAN
-user_gate: PASS
-next_action: initialize Git, audit the complete staged baseline, then create and push the authorized public repository
+review_status: NOT_RUN
+user_gate: NOT_READY
+next_action: capture the current HEAD and run a complete independent P2 review against the new Git baseline before any product fix
 ```
 
 两个 commit 字段始终引用已经存在的历史提交，不引用包含本文件的提交；完整身份关系见 [`WORKFLOW.md`](WORKFLOW.md) 的“提交与审查绑定”。
@@ -24,7 +24,7 @@ next_action: initialize Git, audit the complete staged baseline, then create and
 3. 按需读取 [`PRODUCT.md`](PRODUCT.md)、[`ARCHITECTURE.md`](ARCHITECTURE.md) 和 [`ROADMAP.md`](ROADMAP.md)。
 4. 当前审查结论只看 [`REVIEW.md`](REVIEW.md)。
 
-`P2 / GATE-P2 / WAITING_GATE` 是本次治理迁移前冻结的历史状态；只有 Git 基线与记忆 supersession 收口后，才在新 commit 上重新接管 P2。P3 仍未开始。
+STRUCTURE-V0 已收口并保留在 Git 历史中。当前重新接管的是尚未过审的 `P2 / GATE-P2`；旧 `WAITING_GATE` 和旧审查结论没有被继承。P3 仍未开始。
 
 ## 文档职责
 
